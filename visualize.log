@@ -1,0 +1,202 @@
+06:40:41.242 - [MixNode 3] Received init. Tor enabled=False, hidden=True
+06:40:41.632 - [MixNode 3] No eligible messages at 06:40:41.632 (queue=0)
+06:40:42.639 - [MixNode 3] No eligible messages at 06:40:42.639 (queue=0)
+06:40:43.641 - [MixNode 3] No eligible messages at 06:40:43.641 (queue=0)
+06:40:43.672 - [MixNode 3] Injected cover msg cover-MixNode 3-2126 at 06:40:43.672
+06:40:43.968 - [MixNode 3] Received msg from client 1 (queue=2) at 06:40:43.968
+06:40:43.983 - [MixNode 3] Received msg from client 2 (queue=3) at 06:40:43.983
+06:40:43.985 - [MixNode 3] Received msg from client 0 (queue=4) at 06:40:43.985
+06:40:44.048 - [MixNode 3] Received msg from client 5 (queue=6) at 06:40:44.048
+06:40:44.079 - [MixNode 3] Received msg from client 3 (queue=7) at 06:40:44.079
+06:40:44.048 - [MixNode 3] Received msg from client 4 (queue=5) at 06:40:44.048
+06:40:44.127 - [MixNode 3] Received msg from client None (queue=8) at 06:40:44.127
+06:40:44.645 - [MixNode 3] Shuffled batch of 8 messages at 06:40:44.645
+06:40:44.646 - [MixNode 3] Scheduled msg with jitter=0.217s at 06:40:44.646
+06:40:44.646 - [MixNode 3] Scheduled msg with jitter=0.120s at 06:40:44.646
+06:40:44.647 - [MixNode 3] Scheduled msg with jitter=0.236s at 06:40:44.647
+06:40:44.647 - [MixNode 3] Scheduled msg with jitter=0.137s at 06:40:44.647
+06:40:44.648 - [MixNode 3] Scheduled msg with jitter=0.110s at 06:40:44.648
+06:40:44.649 - [MixNode 3] Scheduled msg with jitter=0.147s at 06:40:44.649
+06:40:44.649 - [MixNode 3] Scheduled msg with jitter=0.121s at 06:40:44.649
+06:40:44.650 - [MixNode 3] Scheduled msg with jitter=0.183s at 06:40:44.650
+06:40:44.768 - [MixNode 3] Forwarded msg_id=cover-MixNode 1-2127 to ('127.0.0.1', 9000) (TCP) at 06:40:44.768
+06:40:44.768 - [MixNode 3] Forwarded msg_id=5-7f6b3e to ('127.0.0.1', 9000) (TCP) at 06:40:44.768
+06:40:44.783 - [MixNode 3] Forwarded msg_id=1-e700b8 to ('127.0.0.1', 9000) (TCP) at 06:40:44.783
+06:40:44.799 - [MixNode 3] Forwarded msg_id=0-eeb038 to ('127.0.0.1', 9000) (TCP) at 06:40:44.799
+06:40:44.799 - [MixNode 3] Forwarded msg_id=3-26e5dc to ('127.0.0.1', 9000) (TCP) at 06:40:44.799
+06:40:44.846 - [MixNode 3] Forwarded msg_id=2-442537 to ('127.0.0.1', 9000) (TCP) at 06:40:44.846
+06:40:44.879 - [MixNode 3] Forwarded msg_id=cover-MixNode 3-2126 to ('127.0.0.1', 9000) (TCP) at 06:40:44.879
+06:40:44.893 - [MixNode 3] Forwarded msg_id=4-f32657 to ('127.0.0.1', 9000) (TCP) at 06:40:44.893
+06:40:45.178 - [MixNode 3] Received msg from client 7 (queue=1) at 06:40:45.178
+06:40:45.502 - [MixNode 3] Received msg from client None (queue=2) at 06:40:45.502
+06:40:45.566 - [MixNode 3] Received msg from client 8 (queue=3) at 06:40:45.566
+06:40:45.566 - [MixNode 3] Received msg from client 6 (queue=4) at 06:40:45.566
+06:40:45.567 - [MixNode 3] Received msg from client 9 (queue=5) at 06:40:45.567
+06:40:45.659 - [MixNode 3] No eligible messages at 06:40:45.659 (queue=5)
+06:40:46.671 - [MixNode 3] Shuffled batch of 5 messages at 06:40:46.671
+06:40:46.671 - [MixNode 3] Scheduled msg with jitter=0.183s at 06:40:46.671
+06:40:46.671 - [MixNode 3] Scheduled msg with jitter=0.234s at 06:40:46.671
+06:40:46.671 - [MixNode 3] Scheduled msg with jitter=0.109s at 06:40:46.671
+06:40:46.671 - [MixNode 3] Scheduled msg with jitter=0.235s at 06:40:46.671
+06:40:46.671 - [MixNode 3] Scheduled msg with jitter=0.200s at 06:40:46.671
+06:40:46.784 - [MixNode 3] Forwarded msg_id=6-ce41b0 to ('127.0.0.1', 9000) (TCP) at 06:40:46.784
+06:40:46.857 - [MixNode 3] Forwarded msg_id=8-0f5497 to ('127.0.0.1', 9000) (TCP) at 06:40:46.857
+06:40:46.876 - [MixNode 3] Forwarded msg_id=7-b964ba to ('127.0.0.1', 9000) (TCP) at 06:40:46.876
+06:40:46.919 - [MixNode 3] Forwarded msg_id=cover-MixNode 2-2127 to ('127.0.0.1', 9000) (TCP) at 06:40:46.919
+06:40:46.919 - [MixNode 3] Forwarded msg_id=9-7aa57e to ('127.0.0.1', 9000) (TCP) at 06:40:46.919
+06:40:47.700 - [MixNode 3] No eligible messages at 06:40:47.700 (queue=0)
+06:40:41.241 - [MixNode 1] Received init. Tor enabled=False, hidden=True
+06:40:41.758 - [MixNode 1] Received msg from client 0 (queue=1) at 06:40:41.758
+06:40:41.816 - [MixNode 1] No eligible messages at 06:40:41.816 (queue=1)
+06:40:41.867 - [MixNode 1] Received msg from client 1 (queue=2) at 06:40:41.867
+06:40:41.976 - [MixNode 1] Received msg from client 2 (queue=3) at 06:40:41.976
+06:40:42.087 - [MixNode 1] Received msg from client 3 (queue=4) at 06:40:42.087
+06:40:42.197 - [MixNode 1] Received msg from client 4 (queue=5) at 06:40:42.197
+06:40:42.302 - [MixNode 1] Injected cover msg cover-MixNode 1-2127 at 06:40:42.302
+06:40:42.305 - [MixNode 1] Received msg from client 5 (queue=7) at 06:40:42.305
+06:40:42.415 - [MixNode 1] Received msg from client 6 (queue=8) at 06:40:42.415
+06:40:42.518 - [MixNode 1] Received msg from client 7 (queue=9) at 06:40:42.518
+06:40:42.628 - [MixNode 1] Received msg from client 8 (queue=10) at 06:40:42.628
+06:40:42.740 - [MixNode 1] Received msg from client 9 (queue=11) at 06:40:42.740
+06:40:42.826 - [MixNode 1] Shuffled batch of 7 messages at 06:40:42.826
+06:40:42.828 - [MixNode 1] Scheduled msg with jitter=0.181s at 06:40:42.828
+06:40:42.828 - [MixNode 1] Scheduled msg with jitter=0.171s at 06:40:42.828
+06:40:42.829 - [MixNode 1] Scheduled msg with jitter=0.161s at 06:40:42.829
+06:40:42.829 - [MixNode 1] Scheduled msg with jitter=0.200s at 06:40:42.829
+06:40:42.830 - [MixNode 1] Scheduled msg with jitter=0.169s at 06:40:42.830
+06:40:42.830 - [MixNode 1] Scheduled msg with jitter=0.235s at 06:40:42.830
+06:40:42.831 - [MixNode 1] Scheduled msg with jitter=0.178s at 06:40:42.831
+06:40:43.004 - [MixNode 1] Forwarded msg_id=3-26e5dc to ('127.0.0.1', 8002) (TCP) at 06:40:43.004
+06:40:43.004 - [MixNode 1] Forwarded msg_id=0-eeb038 to ('127.0.0.1', 8002) (TCP) at 06:40:43.004
+06:40:43.004 - [MixNode 1] Forwarded msg_id=2-442537 to ('127.0.0.1', 8002) (TCP) at 06:40:43.004
+06:40:43.018 - [MixNode 1] Forwarded msg_id=cover-MixNode 1-2127 to ('127.0.0.1', 8002) (TCP) at 06:40:43.018
+06:40:43.018 - [MixNode 1] Forwarded msg_id=4-f32657 to ('127.0.0.1', 8002) (TCP) at 06:40:43.018
+06:40:43.031 - [MixNode 1] Forwarded msg_id=5-7f6b3e to ('127.0.0.1', 8002) (TCP) at 06:40:43.031
+06:40:43.068 - [MixNode 1] Forwarded msg_id=1-e700b8 to ('127.0.0.1', 8002) (TCP) at 06:40:43.068
+06:40:43.843 - [MixNode 1] Shuffled batch of 4 messages at 06:40:43.843
+06:40:43.845 - [MixNode 1] Scheduled msg with jitter=0.214s at 06:40:43.845
+06:40:43.845 - [MixNode 1] Scheduled msg with jitter=0.129s at 06:40:43.845
+06:40:43.846 - [MixNode 1] Scheduled msg with jitter=0.168s at 06:40:43.846
+06:40:43.846 - [MixNode 1] Scheduled msg with jitter=0.234s at 06:40:43.846
+06:40:43.983 - [MixNode 1] Forwarded msg_id=9-7aa57e to ('127.0.0.1', 8002) (TCP) at 06:40:43.983
+06:40:44.028 - [MixNode 1] Forwarded msg_id=8-0f5497 to ('127.0.0.1', 8002) (TCP) at 06:40:44.028
+06:40:44.066 - [MixNode 1] Forwarded msg_id=7-b964ba to ('127.0.0.1', 8002) (TCP) at 06:40:44.066
+06:40:44.094 - [MixNode 1] Forwarded msg_id=6-ce41b0 to ('127.0.0.1', 8002) (TCP) at 06:40:44.094
+06:40:44.862 - [MixNode 1] No eligible messages at 06:40:44.862 (queue=0)
+06:40:45.943 - [MixNode 1] No eligible messages at 06:40:45.943 (queue=0)
+06:40:46.952 - [MixNode 1] No eligible messages at 06:40:46.952 (queue=0)
+06:40:47.341 - [MixNode 1] Injected cover msg cover-MixNode 1-2128 at 06:40:47.341
+06:40:41.240 - [Aggregator] Received init. Expecting 10 clients. Tor enabled=False, hidden_services=['MixNode 1', 'MixNode 2', 'MixNode 3', 'Aggregator']
+06:40:44.769 - [Aggregator] Received msg_id=5-7f6b3e from Client 5. Latency=2.465s. Total received: 1
+06:40:44.769 - [Aggregator] Ignored dummy message cover-MixNode 1-2127 from ('127.0.0.1', 53519)
+06:40:44.784 - [Aggregator] Received msg_id=1-e700b8 from Client 1. Latency=2.920s. Total received: 2
+06:40:44.800 - [Aggregator] Received msg_id=3-26e5dc from Client 3. Latency=2.715s. Total received: 3
+06:40:44.801 - [Aggregator] Received msg_id=0-eeb038 from Client 0. Latency=3.045s. Total received: 4
+06:40:44.847 - [Aggregator] Received msg_id=2-442537 from Client 2. Latency=2.872s. Total received: 5
+06:40:44.894 - [Aggregator] Received msg_id=4-f32657 from Client 4. Latency=2.699s. Total received: 6
+06:40:44.879 - [Aggregator] Ignored dummy message cover-MixNode 3-2126 from ('127.0.0.1', 53525)
+06:40:46.784 - [Aggregator] Received msg_id=6-ce41b0 from Client 6. Latency=4.371s. Total received: 7
+06:40:46.857 - [Aggregator] Received msg_id=8-0f5497 from Client 8. Latency=4.231s. Total received: 8
+06:40:46.877 - [Aggregator] Received msg_id=7-b964ba from Client 7. Latency=4.361s. Total received: 9
+06:40:46.920 - [Aggregator] Received msg_id=9-7aa57e from Client 9. Latency=4.182s. Total received: 10
+06:40:46.920 - [Aggregator] Ignored dummy message cover-MixNode 2-2127 from ('127.0.0.1', 53536)
+06:40:47.835 - [Aggregator] All clients received (10). Aggregated poll vectors at 06:40:47.835
+06:40:47.836 - [Aggregator] Individual masked poll vectors: [[2285444343071686924, 1520164265816022715, 489444732155224220, 1065116411709783351, 1340464827496648938], [2085242434503726176, 624223221493458408, 1922360041694523097, 1637789258702144620, 1527499598141230715], [1340006157798304181, 938109675734026672, 743103170126043777, 1323676036797073583, 1100669367931587041], [1076937335032508005, 328429998318589137, 106680136684380403, 914717592165544356, 857798322775476123], [1786610858325678225, 199449188393855480, 1051481471515070212, 1833281831650583868, 2000084609641321886], [879976955373359228, 1766242446636328543, 2023325339844103044, 1609531759467442651, 1125965539586540375], [1129261663662326093, 338644704643305735, 1027940371017339500, 2053340832627268554, 1922195509643270099], [2060031354826834487, 267422583206091322, 425963846724669365, 603096338745198409, 153169896923166083], [1215570974854232034, 639900267109733309, 200633101532263411, 2096482112092348915, 2124271554025687979], [2281818987047202305, 294942676289670537, 1232439825561158776, 698025881324775400, 1682938829117234469]]
+06:40:47.837 - [Aggregator] Aggregated poll totals: [1, 5, 1, 1, 2]
+06:40:41.239 - [Simulation] Failed to send init to qihpe5ia5atx22vowfkeiwrlazdnbbyc75qaao7wws7tzlwaopnilkad.onion:9000 — name 'socks' is not defined
+06:40:41.240 - [Simulation] Failed to send init to dqrwprinhsf6niv7bjnxetj3xiic2h2rqibvfwm7tjkhzjjtus3s4pqd.onion:8001 — name 'socks' is not defined
+06:40:41.241 - [Simulation] Failed to send init to 5w4m3yrs5fu2j6nyhhugs64bybkvgngo6tko7rtxkajmxxcmnix2ccad.onion:8002 — name 'socks' is not defined
+06:40:41.242 - [Simulation] Failed to send init to zjzoaekxaf5jayadakf26ic7ohng53npnahdbda4uujnkqv42pt2sxqd.onion:8003 — name 'socks' is not defined
+06:40:41.755 - [Client 0] Original value: [0, 1, 0, 0, 0]
+06:40:41.755 - [Client 0] Computed mask: [1076937335032508005, 328429998318589136, 106680136684380403, 914717592165544356, 857798322775476123]
+06:40:41.756 - [Client 0] Masked value ready: [1076937335032508005, 328429998318589137, 106680136684380403, 914717592165544356, 857798322775476123]
+06:40:41.756 - [Client 0] Sending to MixNode 1. Total clients ready: 10
+06:40:41.757 - [Client 0] Sending msg_id=0-eeb038 to MixNode 1 (127.0.0.1) (via TCP)
+06:40:41.863 - [Client 1] Original value: [0, 0, 0, 0, 1]
+06:40:41.864 - [Client 1] Computed mask: [2085242434503726176, 624223221493458408, 1922360041694523097, 1637789258702144620, 1527499598141230714]
+06:40:41.865 - [Client 1] Masked value ready: [2085242434503726176, 624223221493458408, 1922360041694523097, 1637789258702144620, 1527499598141230715]
+06:40:41.865 - [Client 1] Sending to MixNode 1. Total clients ready: 10
+06:40:41.865 - [Client 1] Sending msg_id=1-e700b8 to MixNode 1 (127.0.0.1) (via TCP)
+06:40:41.972 - [Client 2] Original value: [0, 1, 0, 0, 0]
+06:40:41.973 - [Client 2] Computed mask: [1786610858325678225, 199449188393855479, 1051481471515070212, 1833281831650583868, 2000084609641321886]
+06:40:41.974 - [Client 2] Masked value ready: [1786610858325678225, 199449188393855480, 1051481471515070212, 1833281831650583868, 2000084609641321886]
+06:40:41.974 - [Client 2] Sending to MixNode 1. Total clients ready: 10
+06:40:41.975 - [Client 2] Sending msg_id=2-442537 to MixNode 1 (127.0.0.1) (via TCP)
+06:40:42.084 - [Client 3] Original value: [0, 1, 0, 0, 0]
+06:40:42.085 - [Client 3] Computed mask: [1340006157798304181, 938109675734026671, 743103170126043777, 1323676036797073583, 1100669367931587041]
+06:40:42.085 - [Client 3] Masked value ready: [1340006157798304181, 938109675734026672, 743103170126043777, 1323676036797073583, 1100669367931587041]
+06:40:42.086 - [Client 3] Sending to MixNode 1. Total clients ready: 10
+06:40:42.086 - [Client 3] Sending msg_id=3-26e5dc to MixNode 1 (127.0.0.1) (via TCP)
+06:40:42.194 - [Client 4] Original value: [0, 1, 0, 0, 0]
+06:40:42.195 - [Client 4] Computed mask: [879976955373359228, 1766242446636328542, 2023325339844103044, 1609531759467442651, 1125965539586540375]
+06:40:42.195 - [Client 4] Masked value ready: [879976955373359228, 1766242446636328543, 2023325339844103044, 1609531759467442651, 1125965539586540375]
+06:40:42.195 - [Client 4] Sending to MixNode 1. Total clients ready: 10
+06:40:42.196 - [Client 4] Sending msg_id=4-f32657 to MixNode 1 (127.0.0.1) (via TCP)
+06:40:42.302 - [Client 5] Original value: [0, 1, 0, 0, 0]
+06:40:42.302 - [Client 5] Computed mask: [2285444343071686924, 1520164265816022714, 489444732155224220, 1065116411709783351, 1340464827496648938]
+06:40:42.303 - [Client 5] Masked value ready: [2285444343071686924, 1520164265816022715, 489444732155224220, 1065116411709783351, 1340464827496648938]
+06:40:42.303 - [Client 5] Sending to MixNode 1. Total clients ready: 10
+06:40:42.304 - [Client 5] Sending msg_id=5-7f6b3e to MixNode 1 (127.0.0.1) (via TCP)
+06:40:42.411 - [Client 6] Original value: [0, 0, 0, 0, 1]
+06:40:42.412 - [Client 6] Computed mask: [1129261663662326093, 338644704643305735, 1027940371017339500, 2053340832627268554, 1922195509643270098]
+06:40:42.412 - [Client 6] Masked value ready: [1129261663662326093, 338644704643305735, 1027940371017339500, 2053340832627268554, 1922195509643270099]
+06:40:42.413 - [Client 6] Sending to MixNode 1. Total clients ready: 10
+06:40:42.413 - [Client 6] Sending msg_id=6-ce41b0 to MixNode 1 (127.0.0.1) (via TCP)
+06:40:42.514 - [Client 7] Original value: [0, 0, 1, 0, 0]
+06:40:42.515 - [Client 7] Computed mask: [1215570974854232034, 639900267109733309, 200633101532263410, 2096482112092348915, 2124271554025687979]
+06:40:42.515 - [Client 7] Masked value ready: [1215570974854232034, 639900267109733309, 200633101532263411, 2096482112092348915, 2124271554025687979]
+06:40:42.516 - [Client 7] Sending to MixNode 1. Total clients ready: 10
+06:40:42.516 - [Client 7] Sending msg_id=7-b964ba to MixNode 1 (127.0.0.1) (via TCP)
+06:40:42.624 - [Client 8] Original value: [0, 0, 0, 1, 0]
+06:40:42.625 - [Client 8] Computed mask: [2060031354826834487, 267422583206091322, 425963846724669365, 603096338745198408, 153169896923166083]
+06:40:42.625 - [Client 8] Masked value ready: [2060031354826834487, 267422583206091322, 425963846724669365, 603096338745198409, 153169896923166083]
+06:40:42.626 - [Client 8] Sending to MixNode 1. Total clients ready: 10
+06:40:42.626 - [Client 8] Sending msg_id=8-0f5497 to MixNode 1 (127.0.0.1) (via TCP)
+06:40:42.735 - [Client 9] Original value: [1, 0, 0, 0, 0]
+06:40:42.737 - [Client 9] Computed mask: [2281818987047202304, 294942676289670537, 1232439825561158776, 698025881324775400, 1682938829117234469]
+06:40:42.737 - [Client 9] Masked value ready: [2281818987047202305, 294942676289670537, 1232439825561158776, 698025881324775400, 1682938829117234469]
+06:40:42.737 - [Client 9] Sending to MixNode 1. Total clients ready: 10
+06:40:42.738 - [Client 9] Sending msg_id=9-7aa57e to MixNode 1 (127.0.0.1) (via TCP)
+06:40:42.842 - Original client values: [[0, 1, 0, 0, 0], [0, 0, 0, 0, 1], [0, 1, 0, 0, 0], [0, 1, 0, 0, 0], [0, 1, 0, 0, 0], [0, 1, 0, 0, 0], [0, 0, 0, 0, 1], [0, 0, 1, 0, 0], [0, 0, 0, 1, 0], [1, 0, 0, 0, 0]]
+06:40:41.242 - [MixNode 2] Received init. Tor enabled=False, hidden=True
+06:40:41.878 - [MixNode 2] No eligible messages at 06:40:41.878 (queue=0)
+06:40:42.889 - [MixNode 2] No eligible messages at 06:40:42.889 (queue=0)
+06:40:43.004 - [MixNode 2] Received msg from client 2 (queue=1) at 06:40:43.004
+06:40:43.004 - [MixNode 2] Received msg from client 3 (queue=2) at 06:40:43.004
+06:40:43.006 - [MixNode 2] Received msg from client 0 (queue=3) at 06:40:43.006
+06:40:43.019 - [MixNode 2] Received msg from client 4 (queue=4) at 06:40:43.019
+06:40:43.019 - [MixNode 2] Received msg from client None (queue=5) at 06:40:43.019
+06:40:43.031 - [MixNode 2] Received msg from client 5 (queue=6) at 06:40:43.031
+06:40:43.068 - [MixNode 2] Received msg from client 1 (queue=7) at 06:40:43.068
+06:40:43.625 - [MixNode 2] Injected cover msg cover-MixNode 2-2127 at 06:40:43.625
+06:40:43.890 - [MixNode 2] Shuffled batch of 7 messages at 06:40:43.890
+06:40:43.891 - [MixNode 2] Scheduled msg with jitter=0.091s at 06:40:43.891
+06:40:43.892 - [MixNode 2] Scheduled msg with jitter=0.180s at 06:40:43.892
+06:40:43.892 - [MixNode 2] Scheduled msg with jitter=0.226s at 06:40:43.892
+06:40:43.893 - [MixNode 2] Scheduled msg with jitter=0.071s at 06:40:43.893
+06:40:43.894 - [MixNode 2] Scheduled msg with jitter=0.146s at 06:40:43.894
+06:40:43.895 - [MixNode 2] Scheduled msg with jitter=0.078s at 06:40:43.895
+06:40:43.896 - [MixNode 2] Scheduled msg with jitter=0.140s at 06:40:43.896
+06:40:43.967 - [MixNode 2] Forwarded msg_id=1-e700b8 to ('127.0.0.1', 8003) (TCP) at 06:40:43.967
+06:40:43.983 - [MixNode 2] Forwarded msg_id=2-442537 to ('127.0.0.1', 8003) (TCP) at 06:40:43.983
+06:40:43.983 - [MixNode 2] Received msg from client 9 (queue=2) at 06:40:43.983
+06:40:43.983 - [MixNode 2] Forwarded msg_id=0-eeb038 to ('127.0.0.1', 8003) (TCP) at 06:40:43.983
+06:40:44.029 - [MixNode 2] Received msg from client 8 (queue=3) at 06:40:44.029
+06:40:44.046 - [MixNode 2] Forwarded msg_id=4-f32657 to ('127.0.0.1', 8003) (TCP) at 06:40:44.046
+06:40:44.047 - [MixNode 2] Forwarded msg_id=5-7f6b3e to ('127.0.0.1', 8003) (TCP) at 06:40:44.047
+06:40:44.066 - [MixNode 2] Received msg from client 7 (queue=4) at 06:40:44.066
+06:40:44.079 - [MixNode 2] Forwarded msg_id=3-26e5dc to ('127.0.0.1', 8003) (TCP) at 06:40:44.079
+06:40:44.095 - [MixNode 2] Received msg from client 6 (queue=5) at 06:40:44.095
+06:40:44.126 - [MixNode 2] Forwarded msg_id=cover-MixNode 1-2127 to ('127.0.0.1', 8003) (TCP) at 06:40:44.126
+06:40:44.909 - [MixNode 2] Shuffled batch of 5 messages at 06:40:44.909
+06:40:44.928 - [MixNode 2] Scheduled msg with jitter=0.238s at 06:40:44.928
+06:40:45.177 - [MixNode 2] Forwarded msg_id=7-b964ba to ('127.0.0.1', 8003) (TCP) at 06:40:45.177
+06:40:45.338 - [MixNode 2] Scheduled msg with jitter=0.151s at 06:40:45.338
+06:40:45.339 - [MixNode 2] Scheduled msg with jitter=0.222s at 06:40:45.339
+06:40:45.340 - [MixNode 2] Scheduled msg with jitter=0.219s at 06:40:45.340
+06:40:45.340 - [MixNode 2] Scheduled msg with jitter=0.215s at 06:40:45.340
+06:40:45.502 - [MixNode 2] Forwarded msg_id=cover-MixNode 2-2127 to ('127.0.0.1', 8003) (TCP) at 06:40:45.502
+06:40:45.565 - [MixNode 2] Forwarded msg_id=9-7aa57e to ('127.0.0.1', 8003) (TCP) at 06:40:45.565
+06:40:45.565 - [MixNode 2] Forwarded msg_id=8-0f5497 to ('127.0.0.1', 8003) (TCP) at 06:40:45.565
+06:40:46.351 - [MixNode 2] No eligible messages at 06:40:46.351 (queue=0)
+06:40:47.357 - [MixNode 2] No eligible messages at 06:40:47.357 (queue=0)

@@ -1,0 +1,115 @@
+===== RESULTS TIMESTAMP: 20251023_235229 =====
+
+===== ANALYZE METRICS =====
+Skipping invalid line: Expecting value: line 1 column 1 (char 0)
+
+MIXNET METRICS SUMMARY
+----------------------
+Total messages sent (non-dummy): 100
+Delivered messages to Aggregator: 100
+Delivery rate: 100.0%
+Total dummy messages: 24
+
+End-to-End Latency (Client -> Aggregator)
+-----------------------------------------
+E2E latency: mean=3.262s, min=2.624s, max=3.903s
+
+Per-Hop Latency (MixNodes)
+--------------------------
+MixNode 1: mean=0.001s, min=0.000s, max=0.003s
+MixNode 2: mean=1.212s, min=0.587s, max=1.834s
+MixNode 3: mean=1.036s, min=0.825s, max=2.060s
+Aggregator: mean=1.025s, min=0.845s, max=1.235s
+
+Queue Statistics per Node
+-------------------------
+MixNode 1: avg=9.6, max=16
+MixNode 2: avg=5.7, max=12
+MixNode 3: avg=5.9, max=12
+
+Latency Distribution Summary
+----------------------------
+Median E2E latency: 3.291s
+Std dev E2E latency: 0.316s
+
+Metrics analysis complete
+
+
+===== ANALYZE AGGREGATION =====
+
+Secure Aggregation Benchmark Report
+-----------------------------------
+Number of clients expected: 100
+Number of client values loaded: 100
+
+Aggregation Validation
+----------------------
+Expected aggregation (from original values): [19, 13, 18, 26, 24]
+Aggregator reported aggregation         : [19, 13, 18, 26, 24]
+Aggregation result matches expected value
+
+Original Client Values Stats
+----------------------------
+Vector length per client: 5
+  Element 0: min=0, max=1, sum=19, mean=0.19
+  Element 1: min=0, max=1, sum=13, mean=0.13
+  Element 2: min=0, max=1, sum=18, mean=0.18
+  Element 3: min=0, max=1, sum=26, mean=0.26
+  Element 4: min=0, max=1, sum=24, mean=0.24
+
+Masked Values Stats
+-------------------
+Vector length per client: 5
+  Element 0: min=24061205223304206, max=2291381350595453621, sum=119903836479112085471, mean=1199038364791120896.00
+  Element 1: min=32770731040546287, max=2301044319795287611, sum=115292150460684697563, mean=1152921504606846976.00
+  Element 2: min=41196393226449660, max=2264414062441221012, sum=122209679488325779421, mean=1222096794883257856.00
+  Element 3: min=27266500609860193, max=2287423717170203554, sum=108374621433043615723, mean=1083746214330436096.00
+  Element 4: min=29726014165881085, max=2237025491813408534, sum=112986307451471003623, mean=1129863074514710016.00
+
+Consistency Check
+-----------------
+Overall consistency: True
+
+Benchmark analysis complete
+
+
+===== VISUALIZE MIXNET =====
+D:\Assignment\IITM\Sem1\Course\AC\Project\Phase_II\UseCase\visualize.py:82: MatplotlibDeprecationWarning: The get_cmap function was deprecated in Matplotlib 3.7 and will be removed two minor releases later. Use ``matplotlib.colormaps[name]`` or ``matplotlib.colormaps.get_cmap(obj)`` instead.
+  colors = cm.get_cmap("tab20", max(len(client_nodes), 10))  # dynamically scale colors
+[Visualizer] Plot saved at results\20251023_235229\Message_flow.png
+
+
+===== PRIVACY BENCHMARK =====
+[WARN] skipping invalid JSON line 269 in visualize_metrics.log: Expecting value: line 1 column 1 (char 0)
+
+=== PRIVACY & CRYPTO BENCHMARK REPORT ===
+
+-> Correctness / Aggregation check
+  Expected aggregate: [19, 13, 18, 26, 24]
+  Aggregator reported: [19, 13, 18, 26, 24]
+  Match: True
+
+-> Anonymity / unlinkability proxies
+  Observations (queue_len samples): 307
+  Avg anonymity set size: 7.01 (median 7)
+  Avg entropy (bits): 2.53
+  Per-node queue summary:
+    MixNode 3: count=105, avg=5.86, max=12, median=5
+    MixNode 1: count=100, avg=9.60, max=16, median=10.0
+    MixNode 2: count=102, avg=5.67, max=12, median=6.0
+
+-> Timing leakage (rank correlation)
+  N pairs: 100, Spearman rank corr: 0.993
+  (closer to 1 = strong timing linkability; closer to 0 = low direct timing link)
+
+-> Mask randomness heuristic (low bits chi-square)
+  Examined 500 masked values, 256 bins, chi-square=281.31
+  (large chi-square indicates deviation from uniformity in low 16 bits)
+
+-> Tor info (detected via logs)
+  No Tor configuration detected in logs (or not logged)
+
+=== END REPORT ===
+
+[INFO] JSON summary written to results\20251023_235229\privacy_summary_20251023_182232.json
+

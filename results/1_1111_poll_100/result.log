@@ -1,0 +1,113 @@
+===== RESULTS TIMESTAMP: 20251024_004905 =====
+
+===== ANALYZE METRICS =====
+
+MIXNET METRICS SUMMARY
+----------------------
+Total messages sent (non-dummy): 100
+Delivered messages to Aggregator: 100
+Delivery rate: 100.0%
+Total dummy messages: 45
+
+End-to-End Latency (Client -> Aggregator)
+-----------------------------------------
+E2E latency: mean=12.313s, min=10.586s, max=14.464s
+
+Per-Hop Latency (MixNodes)
+--------------------------
+MixNode 1: mean=1.848s, min=1.272s, max=2.538s
+MixNode 2: mean=3.500s, min=2.669s, max=4.337s
+MixNode 3: mean=3.807s, min=2.673s, max=5.382s
+Aggregator: mean=3.196s, min=2.173s, max=6.396s
+
+Queue Statistics per Node
+-------------------------
+MixNode 3: avg=10.0, max=20
+MixNode 2: avg=8.2, max=18
+MixNode 1: avg=9.9, max=16
+
+Latency Distribution Summary
+----------------------------
+Median E2E latency: 12.180s
+Std dev E2E latency: 0.915s
+
+Metrics analysis complete
+
+
+===== ANALYZE AGGREGATION =====
+
+Secure Aggregation Benchmark Report
+-----------------------------------
+Number of clients expected: 100
+Number of client values loaded: 100
+
+Aggregation Validation
+----------------------
+Expected aggregation (from original values): [25, 20, 12, 26, 17]
+Aggregator reported aggregation         : [25, 20, 12, 26, 17]
+Aggregation result matches expected value
+
+Original Client Values Stats
+----------------------------
+Vector length per client: 5
+  Element 0: min=0, max=1, sum=25, mean=0.25
+  Element 1: min=0, max=1, sum=20, mean=0.20
+  Element 2: min=0, max=1, sum=12, mean=0.12
+  Element 3: min=0, max=1, sum=26, mean=0.26
+  Element 4: min=0, max=1, sum=17, mean=0.17
+
+Masked Values Stats
+-------------------
+Vector length per client: 5
+  Element 0: min=11146031463979038, max=2304352617134326794, sum=119903836479112085477, mean=1199038364791120896.00
+  Element 1: min=3569777495409288, max=2297309852711868388, sum=110680464442257309668, mean=1106804644422573056.00
+  Element 2: min=6957640249999186, max=2291491316208330032, sum=112986307451471003611, mean=1129863074514710016.00
+  Element 3: min=14350523751467483, max=2242344935465601095, sum=124515522497539473380, mean=1245155224975394816.00
+  Element 4: min=124733096395273203, max=2292659266971011165, sum=117597993469898391518, mean=1175979934698983936.00
+
+Consistency Check
+-----------------
+Overall consistency: True
+
+Benchmark analysis complete
+
+
+===== VISUALIZE MIXNET =====
+D:\Assignment\IITM\Sem1\Course\AC\Project\Phase_II\UseCase\visualize.py:82: MatplotlibDeprecationWarning: The get_cmap function was deprecated in Matplotlib 3.7 and will be removed two minor releases later. Use ``matplotlib.colormaps[name]`` or ``matplotlib.colormaps.get_cmap(obj)`` instead.
+  colors = cm.get_cmap("tab20", max(len(client_nodes), 10))  # dynamically scale colors
+[Visualizer] Plot saved at results\20251024_004905\Message_flow.png
+
+
+===== PRIVACY BENCHMARK =====
+
+=== PRIVACY & CRYPTO BENCHMARK REPORT ===
+
+-> Correctness / Aggregation check
+  Expected aggregate: [25, 20, 12, 26, 17]
+  Aggregator reported: [25, 20, 12, 26, 17]
+  Match: True
+
+-> Anonymity / unlinkability proxies
+  Observations (queue_len samples): 314
+  Avg anonymity set size: 9.37 (median 9.0)
+  Avg entropy (bits): 3.06
+  Per-node queue summary:
+    MixNode 3: count=109, avg=10.00, max=20, median=10
+    MixNode 2: count=105, avg=8.23, max=18, median=8
+    MixNode 1: count=100, avg=9.87, max=16, median=9.0
+
+-> Timing leakage (rank correlation)
+  N pairs: 100, Spearman rank corr: 0.981
+  (closer to 1 = strong timing linkability; closer to 0 = low direct timing link)
+
+-> Mask randomness heuristic (low bits chi-square)
+  Examined 500 masked values, 256 bins, chi-square=254.69
+  (large chi-square indicates deviation from uniformity in low 16 bits)
+
+-> Tor info (detected via logs)
+  Tor enabled: {'detected': True, 'tor_enabled': True, 'hidden_services': ['MixNode 1', 'MixNode 2', 'MixNode 3', 'Aggregator']}
+
+=== END REPORT ===
+
+[INFO] JSON summary written to results\20251024_004905\privacy_summary_20251023_191908.json
+

@@ -1,0 +1,125 @@
+===== RESULTS TIMESTAMP: 20251023_235341 =====
+
+===== ANALYZE METRICS =====
+Skipping invalid line: Expecting value: line 1 column 1 (char 0)
+Skipping invalid line: Expecting value: line 1 column 1 (char 0)
+Skipping invalid line: Expecting value: line 1 column 1 (char 0)
+Skipping invalid line: Expecting value: line 1 column 1 (char 0)
+Skipping invalid line: Expecting value: line 1 column 1 (char 0)
+Skipping invalid line: Expecting value: line 1 column 1 (char 0)
+
+MIXNET METRICS SUMMARY
+----------------------
+Total messages sent (non-dummy): 500
+Delivered messages to Aggregator: 500
+Delivery rate: 100.0%
+Total dummy messages: 106
+
+End-to-End Latency (Client -> Aggregator)
+-----------------------------------------
+E2E latency: mean=3.465s, min=2.715s, max=4.123s
+
+Per-Hop Latency (MixNodes)
+--------------------------
+MixNode 1: mean=0.002s, min=0.000s, max=0.009s
+MixNode 2: mean=1.181s, min=0.588s, max=1.911s
+MixNode 3: mean=1.258s, min=0.872s, max=2.239s
+Aggregator: mean=1.050s, min=0.827s, max=2.512s
+
+Queue Statistics per Node
+-------------------------
+MixNode 3: avg=5.9, max=13
+MixNode 1: avg=9.8, max=16
+MixNode 2: avg=12.7, max=21
+
+Latency Distribution Summary
+----------------------------
+Median E2E latency: 3.456s
+Std dev E2E latency: 0.315s
+
+Metrics analysis complete
+
+
+===== ANALYZE AGGREGATION =====
+
+Secure Aggregation Benchmark Report
+-----------------------------------
+Number of clients expected: 500
+Number of client values loaded: 500
+
+Aggregation Validation
+----------------------
+Expected aggregation (from original values): [89, 106, 100, 100, 105]
+Aggregator reported aggregation         : [89, 106, 100, 100, 105]
+Aggregation result matches expected value
+
+Original Client Values Stats
+----------------------------
+Vector length per client: 5
+  Element 0: min=0, max=1, sum=89, mean=0.18
+  Element 1: min=0, max=1, sum=106, mean=0.21
+  Element 2: min=0, max=1, sum=100, mean=0.20
+  Element 3: min=0, max=1, sum=100, mean=0.20
+  Element 4: min=0, max=1, sum=105, mean=0.21
+
+Masked Values Stats
+-------------------
+Vector length per client: 5
+  Element 0: min=873218911465928, max=2303677783859372192, sum=571849066284996099937, mean=1143698132569992192.00
+  Element 1: min=48285275829709, max=2305631750946707153, sum=576460752303423487856, mean=1152921504606846976.00
+  Element 2: min=1942429530333540, max=2300811197496768745, sum=576460752303423487850, mean=1152921504606846976.00
+  Element 3: min=5865623487754947, max=2300923377987907864, sum=569543223275782405997, mean=1139086446551564800.00
+  Element 4: min=4741199221788881, max=2298899614948095745, sum=571849066284996099953, mean=1143698132569992192.00
+
+Consistency Check
+-----------------
+Overall consistency: True
+
+Benchmark analysis complete
+
+
+===== VISUALIZE MIXNET =====
+D:\Assignment\IITM\Sem1\Course\AC\Project\Phase_II\UseCase\visualize.py:82: MatplotlibDeprecationWarning: The get_cmap function was deprecated in Matplotlib 3.7 and will be removed two minor releases later. Use ``matplotlib.colormaps[name]`` or ``matplotlib.colormaps.get_cmap(obj)`` instead.
+  colors = cm.get_cmap("tab20", max(len(client_nodes), 10))  # dynamically scale colors
+[Visualizer] Plot saved at results\20251023_235341\Message_flow.png
+
+
+===== PRIVACY BENCHMARK =====
+[WARN] skipping invalid JSON line 9 in visualize_metrics.log: Expecting value: line 1 column 1 (char 0)
+[WARN] skipping invalid JSON line 666 in visualize_metrics.log: Expecting value: line 1 column 1 (char 0)
+[WARN] skipping invalid JSON line 894 in visualize_metrics.log: Expecting value: line 1 column 1 (char 0)
+[WARN] skipping invalid JSON line 910 in visualize_metrics.log: Expecting value: line 1 column 1 (char 0)
+[WARN] skipping invalid JSON line 962 in visualize_metrics.log: Expecting value: line 1 column 1 (char 0)
+[WARN] skipping invalid JSON line 2637 in visualize_metrics.log: Expecting value: line 1 column 1 (char 0)
+
+=== PRIVACY & CRYPTO BENCHMARK REPORT ===
+
+-> Correctness / Aggregation check
+  Expected aggregate: [89, 106, 100, 100, 105]
+  Aggregator reported: [89, 106, 100, 100, 105]
+  Match: True
+
+-> Anonymity / unlinkability proxies
+  Observations (queue_len samples): 1526
+  Avg anonymity set size: 9.43 (median 9.0)
+  Avg entropy (bits): 3.01
+  Per-node queue summary:
+    MixNode 3: count=516, avg=5.90, max=13, median=6.0
+    MixNode 1: count=500, avg=9.79, max=16, median=10.0
+    MixNode 2: count=510, avg=12.65, max=21, median=13.0
+
+-> Timing leakage (rank correlation)
+  N pairs: 500, Spearman rank corr: 1.000
+  (closer to 1 = strong timing linkability; closer to 0 = low direct timing link)
+
+-> Mask randomness heuristic (low bits chi-square)
+  Examined 2500 masked values, 256 bins, chi-square=263.57
+  (large chi-square indicates deviation from uniformity in low 16 bits)
+
+-> Tor info (detected via logs)
+  No Tor configuration detected in logs (or not logged)
+
+=== END REPORT ===
+
+[INFO] JSON summary written to results\20251023_235341\privacy_summary_20251023_182350.json
+

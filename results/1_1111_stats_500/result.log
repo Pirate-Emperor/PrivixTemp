@@ -1,0 +1,122 @@
+===== RESULTS TIMESTAMP: 20251024_002956 =====
+
+===== ANALYZE METRICS =====
+Skipping invalid line: Expecting value: line 1 column 1 (char 0)
+Skipping invalid line: Expecting value: line 1 column 1 (char 0)
+Skipping invalid line: Expecting value: line 1 column 1 (char 0)
+Skipping invalid line: Unterminated string starting at: line 1 column 1 (char 0)
+Skipping invalid line: Expecting ',' delimiter: line 1 column 237 (char 236)
+Skipping invalid line: Expecting value: line 1 column 1 (char 0)
+
+MIXNET METRICS SUMMARY
+----------------------
+Total messages sent (non-dummy): 500
+Delivered messages to Aggregator: 500
+Delivery rate: 100.0%
+Total dummy messages: 134
+
+End-to-End Latency (Client -> Aggregator)
+-----------------------------------------
+E2E latency: mean=29.175s, min=20.993s, max=37.274s
+
+Per-Hop Latency (MixNodes)
+--------------------------
+MixNode 1: mean=6.536s, min=1.999s, max=12.341s
+MixNode 2: mean=8.116s, min=2.923s, max=20.419s
+MixNode 3: mean=6.553s, min=3.590s, max=20.046s
+Aggregator: mean=8.130s, min=3.885s, max=19.858s
+
+Queue Statistics per Node
+-------------------------
+MixNode 3: avg=22.9, max=73
+MixNode 2: avg=23.8, max=83
+MixNode 1: avg=23.1, max=81
+
+Latency Distribution Summary
+----------------------------
+Median E2E latency: 29.486s
+Std dev E2E latency: 3.486s
+
+Metrics analysis complete
+
+
+===== ANALYZE AGGREGATION =====
+
+Secure Aggregation Benchmark Report
+-----------------------------------
+Number of clients expected: 500
+Number of client values loaded: 500
+
+Aggregation Validation
+----------------------
+Expected aggregation (from original values): 24790
+Aggregator reported aggregation         : 24790
+Aggregation result matches expected value
+
+Original Client Values Stats
+----------------------------
+Min: 0, Max: 100, Sum: 24790, Mean: 49.58
+
+Masked Values Stats
+-------------------
+Min: 1970613339706095, Max: 2298692280555465710, Sum: 581072438321850900442, Mean: 1162144876643701760.00
+
+Consistency Check
+-----------------
+Overall consistency: True
+
+Benchmark analysis complete
+
+
+===== VISUALIZE MIXNET =====
+Traceback (most recent call last):
+  File "D:\Assignment\IITM\Sem1\Course\AC\Project\Phase_II\UseCase\visualize.py", line 35, in <module>
+    t_sec = ts_to_seconds(ts)
+  File "D:\Assignment\IITM\Sem1\Course\AC\Project\Phase_II\UseCase\visualize.py", line 21, in ts_to_seconds
+    t = datetime.strptime(ts, "%H:%M:%S.%f")
+  File "D:\Program Files\Python\Python39\lib\_strptime.py", line 568, in _strptime_datetime
+    tt, fraction, gmtoff_fraction = _strptime(data_string, format)
+  File "D:\Program Files\Python\Python39\lib\_strptime.py", line 349, in _strptime
+    raise ValueError("time data %r does not match format %r" %
+ValueError: time data '000:29:12.334' does not match format '%H:%M:%S.%f'
+
+
+===== PRIVACY BENCHMARK =====
+[WARN] skipping invalid JSON line 126 in visualize_metrics.log: Expecting value: line 1 column 1 (char 0)
+[WARN] skipping invalid JSON line 135 in visualize_metrics.log: Expecting value: line 1 column 1 (char 0)
+[WARN] skipping invalid JSON line 235 in visualize_metrics.log: Expecting value: line 1 column 1 (char 0)
+[WARN] skipping invalid JSON line 1910 in visualize_metrics.log: Unterminated string starting at: line 1 column 1 (char 0)
+[WARN] skipping invalid JSON line 2714 in visualize_metrics.log: Expecting ',' delimiter: line 1 column 237 (char 236)
+[WARN] skipping invalid JSON line 2721 in visualize_metrics.log: Expecting value: line 1 column 1 (char 0)
+
+=== PRIVACY & CRYPTO BENCHMARK REPORT ===
+
+-> Correctness / Aggregation check
+  Expected aggregate: 24790
+  Aggregator reported: 24790
+  Match: True
+
+-> Anonymity / unlinkability proxies
+  Observations (queue_len samples): 1525
+  Avg anonymity set size: 23.29 (median 18)
+  Avg entropy (bits): 4.08
+  Per-node queue summary:
+    MixNode 3: count=518, avg=22.94, max=73, median=17.0
+    MixNode 2: count=510, avg=23.77, max=83, median=20.0
+    MixNode 1: count=497, avg=23.14, max=81, median=18
+
+-> Timing leakage (rank correlation)
+  N pairs: 500, Spearman rank corr: 0.989
+  (closer to 1 = strong timing linkability; closer to 0 = low direct timing link)
+
+-> Mask randomness heuristic (low bits chi-square)
+  Examined 500 masked values, 256 bins, chi-square=285.41
+  (large chi-square indicates deviation from uniformity in low 16 bits)
+
+-> Tor info (detected via logs)
+  Tor enabled: {'detected': True, 'tor_enabled': True, 'hidden_services': ['MixNode 1', 'MixNode 2', 'MixNode 3', 'Aggregator']}
+
+=== END REPORT ===
+
+[INFO] JSON summary written to results\20251024_002956\privacy_summary_20251023_185958.json
+

@@ -1,0 +1,107 @@
+===== RESULTS TIMESTAMP: 20251024_003247 =====
+
+===== ANALYZE METRICS =====
+Skipping invalid line: Extra data: line 1 column 5 (char 4)
+Skipping invalid line: Expecting value: line 1 column 1 (char 0)
+
+MIXNET METRICS SUMMARY
+----------------------
+Total messages sent (non-dummy): 500
+Delivered messages to Aggregator: 500
+Delivery rate: 100.0%
+Total dummy messages: 109
+
+End-to-End Latency (Client -> Aggregator)
+-----------------------------------------
+E2E latency: mean=3.528s, min=2.353s, max=4.420s
+
+Per-Hop Latency (MixNodes)
+--------------------------
+MixNode 1: mean=0.002s, min=0.000s, max=0.050s
+MixNode 2: mean=1.170s, min=0.581s, max=1.825s
+MixNode 3: mean=1.041s, min=0.827s, max=2.644s
+Aggregator: mean=1.328s, min=0.567s, max=2.228s
+
+Queue Statistics per Node
+-------------------------
+MixNode 3: avg=11.3, max=20
+MixNode 1: avg=9.7, max=15
+MixNode 2: avg=5.7, max=11
+
+Latency Distribution Summary
+----------------------------
+Median E2E latency: 3.532s
+Std dev E2E latency: 0.396s
+
+Metrics analysis complete
+
+
+===== ANALYZE AGGREGATION =====
+
+Secure Aggregation Benchmark Report
+-----------------------------------
+Number of clients expected: 500
+Number of client values loaded: 500
+
+Aggregation Validation
+----------------------
+Expected aggregation (from original values): 24510
+Aggregator reported aggregation         : 24510
+Aggregation result matches expected value
+
+Original Client Values Stats
+----------------------------
+Min: 0, Max: 100, Sum: 24510, Mean: 49.02
+
+Masked Values Stats
+-------------------
+Min: 177690326848620, Max: 2295910786310001088, Sum: 594907496377133063868, Mean: 1189814992754266112.00
+
+Consistency Check
+-----------------
+Overall consistency: True
+
+Benchmark analysis complete
+
+
+===== VISUALIZE MIXNET =====
+D:\Assignment\IITM\Sem1\Course\AC\Project\Phase_II\UseCase\visualize.py:82: MatplotlibDeprecationWarning: The get_cmap function was deprecated in Matplotlib 3.7 and will be removed two minor releases later. Use ``matplotlib.colormaps[name]`` or ``matplotlib.colormaps.get_cmap(obj)`` instead.
+  colors = cm.get_cmap("tab20", max(len(client_nodes), 10))  # dynamically scale colors
+[Visualizer] Plot saved at results\20251024_003247\Message_flow.png
+
+
+===== PRIVACY BENCHMARK =====
+[WARN] skipping invalid JSON line 1556 in visualize_metrics.log: Extra data: line 1 column 5 (char 4)
+[WARN] skipping invalid JSON line 1754 in visualize_metrics.log: Expecting value: line 1 column 1 (char 0)
+
+=== PRIVACY & CRYPTO BENCHMARK REPORT ===
+
+-> Correctness / Aggregation check
+  Expected aggregate: 24510
+  Aggregator reported: 24510
+  Match: True
+
+-> Anonymity / unlinkability proxies
+  Observations (queue_len samples): 1530
+  Avg anonymity set size: 8.92 (median 9.0)
+  Avg entropy (bits): 2.93
+  Per-node queue summary:
+    MixNode 3: count=524, avg=11.32, max=20, median=12.0
+    MixNode 2: count=507, avg=5.70, max=11, median=6
+    MixNode 1: count=499, avg=9.67, max=15, median=10
+
+-> Timing leakage (rank correlation)
+  N pairs: 500, Spearman rank corr: 1.000
+  (closer to 1 = strong timing linkability; closer to 0 = low direct timing link)
+
+-> Mask randomness heuristic (low bits chi-square)
+  Examined 500 masked values, 256 bins, chi-square=241.38
+  (large chi-square indicates deviation from uniformity in low 16 bits)
+
+-> Tor info (detected via logs)
+  No Tor configuration detected in logs (or not logged)
+
+=== END REPORT ===
+
+[INFO] JSON summary written to results\20251024_003247\privacy_summary_20251023_190256.json
+

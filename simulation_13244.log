@@ -1,0 +1,229 @@
+06:40:41.242 - [MixNode 3] Received init. Tor enabled=False, hidden=True
+06:40:41.632 - [MixNode 3] No eligible messages at 06:40:41.632 (queue=0)
+06:40:42.639 - [MixNode 3] No eligible messages at 06:40:42.639 (queue=0)
+06:40:43.641 - [MixNode 3] No eligible messages at 06:40:43.641 (queue=0)
+06:40:43.672 - [MixNode 3] Injected cover msg cover-MixNode 3-2126 at 06:40:43.672
+06:40:43.968 - [MixNode 3] Received msg from client 1 (queue=2) at 06:40:43.968
+06:40:43.983 - [MixNode 3] Received msg from client 2 (queue=3) at 06:40:43.983
+06:40:43.985 - [MixNode 3] Received msg from client 0 (queue=4) at 06:40:43.985
+06:40:44.048 - [MixNode 3] Received msg from client 5 (queue=6) at 06:40:44.048
+06:40:44.079 - [MixNode 3] Received msg from client 3 (queue=7) at 06:40:44.079
+06:40:44.048 - [MixNode 3] Received msg from client 4 (queue=5) at 06:40:44.048
+06:40:44.127 - [MixNode 3] Received msg from client None (queue=8) at 06:40:44.127
+06:40:44.645 - [MixNode 3] Shuffled batch of 8 messages at 06:40:44.645
+06:40:44.646 - [MixNode 3] Scheduled msg with jitter=0.217s at 06:40:44.646
+06:40:44.646 - [MixNode 3] Scheduled msg with jitter=0.120s at 06:40:44.646
+06:40:44.647 - [MixNode 3] Scheduled msg with jitter=0.236s at 06:40:44.647
+06:40:44.647 - [MixNode 3] Scheduled msg with jitter=0.137s at 06:40:44.647
+06:40:44.648 - [MixNode 3] Scheduled msg with jitter=0.110s at 06:40:44.648
+06:40:44.649 - [MixNode 3] Scheduled msg with jitter=0.147s at 06:40:44.649
+06:40:44.649 - [MixNode 3] Scheduled msg with jitter=0.121s at 06:40:44.649
+06:40:44.650 - [MixNode 3] Scheduled msg with jitter=0.183s at 06:40:44.650
+06:40:44.768 - [MixNode 3] Forwarded msg_id=cover-MixNode 1-2127 to ('127.0.0.1', 9000) (TCP) at 06:40:44.768
+06:40:44.768 - [MixNode 3] Forwarded msg_id=5-7f6b3e to ('127.0.0.1', 9000) (TCP) at 06:40:44.768
+06:40:44.783 - [MixNode 3] Forwarded msg_id=1-e700b8 to ('127.0.0.1', 9000) (TCP) at 06:40:44.783
+06:40:44.799 - [MixNode 3] Forwarded msg_id=0-eeb038 to ('127.0.0.1', 9000) (TCP) at 06:40:44.799
+06:40:44.799 - [MixNode 3] Forwarded msg_id=3-26e5dc to ('127.0.0.1', 9000) (TCP) at 06:40:44.799
+06:40:44.846 - [MixNode 3] Forwarded msg_id=2-442537 to ('127.0.0.1', 9000) (TCP) at 06:40:44.846
+06:40:44.879 - [MixNode 3] Forwarded msg_id=cover-MixNode 3-2126 to ('127.0.0.1', 9000) (TCP) at 06:40:44.879
+06:40:44.893 - [MixNode 3] Forwarded msg_id=4-f32657 to ('127.0.0.1', 9000) (TCP) at 06:40:44.893
+06:40:45.178 - [MixNode 3] Received msg from client 7 (queue=1) at 06:40:45.178
+06:40:45.502 - [MixNode 3] Received msg from client None (queue=2) at 06:40:45.502
+06:40:45.566 - [MixNode 3] Received msg from client 8 (queue=3) at 06:40:45.566
+06:40:45.566 - [MixNode 3] Received msg from client 6 (queue=4) at 06:40:45.566
+06:40:45.567 - [MixNode 3] Received msg from client 9 (queue=5) at 06:40:45.567
+06:40:45.659 - [MixNode 3] No eligible messages at 06:40:45.659 (queue=5)
+06:40:46.671 - [MixNode 3] Shuffled batch of 5 messages at 06:40:46.671
+06:40:46.671 - [MixNode 3] Scheduled msg with jitter=0.183s at 06:40:46.671
+06:40:46.671 - [MixNode 3] Scheduled msg with jitter=0.234s at 06:40:46.671
+06:40:46.671 - [MixNode 3] Scheduled msg with jitter=0.109s at 06:40:46.671
+06:40:46.671 - [MixNode 3] Scheduled msg with jitter=0.235s at 06:40:46.671
+06:40:46.671 - [MixNode 3] Scheduled msg with jitter=0.200s at 06:40:46.671
+06:40:46.784 - [MixNode 3] Forwarded msg_id=6-ce41b0 to ('127.0.0.1', 9000) (TCP) at 06:40:46.784
+06:40:46.857 - [MixNode 3] Forwarded msg_id=8-0f5497 to ('127.0.0.1', 9000) (TCP) at 06:40:46.857
+06:40:46.876 - [MixNode 3] Forwarded msg_id=7-b964ba to ('127.0.0.1', 9000) (TCP) at 06:40:46.876
+06:40:46.919 - [MixNode 3] Forwarded msg_id=cover-MixNode 2-2127 to ('127.0.0.1', 9000) (TCP) at 06:40:46.919
+06:40:46.919 - [MixNode 3] Forwarded msg_id=9-7aa57e to ('127.0.0.1', 9000) (TCP) at 06:40:46.919
+06:40:47.700 - [MixNode 3] No eligible messages at 06:40:47.700 (queue=0)
+06:40:48.688 - [MixNode 3] Injected cover msg cover-MixNode 3-2127 at 06:40:48.688
+06:40:49.445 - [MixNode 3] Received msg from client None (queue=2) at 06:40:49.445
+06:40:49.541 - [MixNode 3] Received msg from client None (queue=3) at 06:40:49.541
+06:40:49.715 - [MixNode 3] Shuffled batch of 1 messages at 06:40:49.715
+06:40:49.715 - [MixNode 3] Scheduled msg with jitter=0.199s at 06:40:49.715
+06:40:49.921 - [MixNode 3] Forwarded msg_id=cover-MixNode 3-2127 to ('127.0.0.1', 9000) (TCP) at 06:40:49.921
+06:40:50.718 - [MixNode 3] Shuffled batch of 2 messages at 06:40:50.718
+06:40:50.718 - [MixNode 3] Scheduled msg with jitter=0.074s at 06:40:50.718
+06:40:50.718 - [MixNode 3] Scheduled msg with jitter=0.137s at 06:40:50.718
+06:40:50.804 - [MixNode 3] Forwarded msg_id=cover-MixNode 2-2128 to ('127.0.0.1', 9000) (TCP) at 06:40:50.804
+06:40:50.862 - [MixNode 3] Forwarded msg_id=cover-MixNode 1-2128 to ('127.0.0.1', 9000) (TCP) at 06:40:50.862
+06:40:51.735 - [MixNode 3] No eligible messages at 06:40:51.735 (queue=0)
+06:40:52.748 - [MixNode 3] No eligible messages at 06:40:52.748 (queue=0)
+06:40:53.723 - [MixNode 3] Injected cover msg cover-MixNode 3-2128 at 06:40:53.723
+06:40:53.753 - [MixNode 3] No eligible messages at 06:40:53.753 (queue=1)
+06:40:54.568 - [MixNode 3] Received msg from client None (queue=2) at 06:40:54.568
+06:40:54.677 - [MixNode 3] Received msg from client None (queue=3) at 06:40:54.677
+06:40:54.768 - [MixNode 3] Shuffled batch of 1 messages at 06:40:54.768
+06:40:54.769 - [MixNode 3] Scheduled msg with jitter=0.057s at 06:40:54.769
+06:40:54.832 - [MixNode 3] Forwarded msg_id=cover-MixNode 3-2128 to ('127.0.0.1', 9000) (TCP) at 06:40:54.832
+06:40:55.783 - [MixNode 3] Shuffled batch of 2 messages at 06:40:55.783
+06:40:55.784 - [MixNode 3] Scheduled msg with jitter=0.217s at 06:40:55.784
+06:40:55.784 - [MixNode 3] Scheduled msg with jitter=0.123s at 06:40:55.784
+06:40:55.912 - [MixNode 3] Forwarded msg_id=cover-MixNode 1-2129 to ('127.0.0.1', 9000) (TCP) at 06:40:55.912
+06:40:56.004 - [MixNode 3] Forwarded msg_id=cover-MixNode 2-2129 to ('127.0.0.1', 9000) (TCP) at 06:40:56.004
+06:40:56.800 - [MixNode 3] No eligible messages at 06:40:56.800 (queue=0)
+06:40:57.804 - [MixNode 3] No eligible messages at 06:40:57.804 (queue=0)
+06:40:58.727 - [MixNode 3] Injected cover msg cover-MixNode 3-2129 at 06:40:58.727
+06:40:58.807 - [MixNode 3] No eligible messages at 06:40:58.807 (queue=1)
+06:40:59.733 - [MixNode 3] Received msg from client None (queue=2) at 06:40:59.733
+06:40:59.749 - [MixNode 3] Received msg from client None (queue=3) at 06:40:59.749
+06:40:59.812 - [MixNode 3] Shuffled batch of 1 messages at 06:40:59.812
+06:40:59.813 - [MixNode 3] Scheduled msg with jitter=0.124s at 06:40:59.813
+06:40:59.938 - [MixNode 3] Forwarded msg_id=cover-MixNode 3-2129 to ('127.0.0.1', 9000) (TCP) at 06:40:59.938
+06:41:00.822 - [MixNode 3] Shuffled batch of 2 messages at 06:41:00.822
+06:41:00.824 - [MixNode 3] Scheduled msg with jitter=0.147s at 06:41:00.824
+06:41:00.824 - [MixNode 3] Scheduled msg with jitter=0.100s at 06:41:00.824
+06:41:00.933 - [MixNode 3] Forwarded msg_id=cover-MixNode 1-2130 to ('127.0.0.1', 9000) (TCP) at 06:41:00.933
+06:41:00.984 - [MixNode 3] Forwarded msg_id=cover-MixNode 2-2130 to ('127.0.0.1', 9000) (TCP) at 06:41:00.984
+06:41:01.832 - [MixNode 3] No eligible messages at 06:41:01.832 (queue=0)
+06:41:02.846 - [MixNode 3] No eligible messages at 06:41:02.846 (queue=0)
+06:41:03.737 - [MixNode 3] Injected cover msg cover-MixNode 3-2130 at 06:41:03.737
+06:41:03.861 - [MixNode 3] No eligible messages at 06:41:03.861 (queue=1)
+06:41:04.723 - [MixNode 3] Received msg from client None (queue=2) at 06:41:04.723
+06:41:05.968 - [MixNode 3] Shuffled batch of 3 messages at 06:41:05.968
+06:41:05.969 - [MixNode 3] Scheduled msg with jitter=0.126s at 06:41:05.969
+06:41:05.970 - [MixNode 3] Scheduled msg with jitter=0.126s at 06:41:05.970
+06:41:05.970 - [MixNode 3] Scheduled msg with jitter=0.069s at 06:41:05.970
+06:41:06.042 - [MixNode 3] Forwarded msg_id=cover-MixNode 3-2130 to ('127.0.0.1', 9000) (TCP) at 06:41:06.042
+06:41:06.102 - [MixNode 3] Forwarded msg_id=cover-MixNode 2-2131 to ('127.0.0.1', 9000) (TCP) at 06:41:06.102
+06:41:06.102 - [MixNode 3] Forwarded msg_id=cover-MixNode 1-2131 to ('127.0.0.1', 9000) (TCP) at 06:41:06.102
+06:41:06.975 - [MixNode 3] No eligible messages at 06:41:06.975 (queue=0)
+06:41:07.977 - [MixNode 3] No eligible messages at 06:41:07.977 (queue=0)
+06:41:08.894 - [MixNode 3] Received msg from client None (queue=1) at 06:41:08.894
+06:41:08.989 - [MixNode 3] No eligible messages at 06:41:08.989 (queue=1)
+06:41:09.890 - [MixNode 3] Received msg from client None (queue=2) at 06:41:09.890
+06:41:09.952 - [MixNode 3] Injected cover msg cover-MixNode 3-2131 at 06:41:09.952
+06:41:10.000 - [MixNode 3] Shuffled batch of 1 messages at 06:41:10.000
+06:41:10.001 - [MixNode 3] Scheduled msg with jitter=0.074s at 06:41:10.001
+06:41:10.080 - [MixNode 3] Forwarded msg_id=cover-MixNode 1-2132 to ('127.0.0.1', 9000) (TCP) at 06:41:10.080
+06:41:11.006 - [MixNode 3] Shuffled batch of 2 messages at 06:41:11.006
+06:41:11.007 - [MixNode 3] Scheduled msg with jitter=0.228s at 06:41:11.007
+06:41:11.007 - [MixNode 3] Scheduled msg with jitter=0.127s at 06:41:11.007
+06:41:11.147 - [MixNode 3] Forwarded msg_id=cover-MixNode 2-2132 to ('127.0.0.1', 9000) (TCP) at 06:41:11.147
+06:41:11.243 - [MixNode 3] Forwarded msg_id=cover-MixNode 3-2131 to ('127.0.0.1', 9000) (TCP) at 06:41:11.243
+06:41:12.012 - [MixNode 3] No eligible messages at 06:41:12.012 (queue=0)
+06:41:13.018 - [MixNode 3] No eligible messages at 06:41:13.018 (queue=0)
+06:41:13.849 - [MixNode 3] Received msg from client None (queue=1) at 06:41:13.848
+06:41:14.030 - [MixNode 3] No eligible messages at 06:41:14.030 (queue=1)
+06:41:14.965 - [MixNode 3] Injected cover msg cover-MixNode 3-2132 at 06:41:14.965
+06:41:14.965 - [MixNode 3] Received msg from client None (queue=3) at 06:41:14.965
+06:41:15.042 - [MixNode 3] Shuffled batch of 1 messages at 06:41:15.042
+06:41:15.043 - [MixNode 3] Scheduled msg with jitter=0.230s at 06:41:15.043
+06:41:15.279 - [MixNode 3] Forwarded msg_id=cover-MixNode 1-2133 to ('127.0.0.1', 9000) (TCP) at 06:41:15.279
+06:41:16.045 - [MixNode 3] Shuffled batch of 2 messages at 06:41:16.045
+06:41:16.046 - [MixNode 3] Scheduled msg with jitter=0.057s at 06:41:16.046
+06:41:16.046 - [MixNode 3] Scheduled msg with jitter=0.051s at 06:41:16.046
+06:41:16.107 - [MixNode 3] Forwarded msg_id=cover-MixNode 3-2132 to ('127.0.0.1', 9000) (TCP) at 06:41:16.107
+06:41:16.107 - [MixNode 3] Forwarded msg_id=cover-MixNode 2-2133 to ('127.0.0.1', 9000) (TCP) at 06:41:16.107
+06:41:17.053 - [MixNode 3] No eligible messages at 06:41:17.053 (queue=0)
+06:41:18.063 - [MixNode 3] No eligible messages at 06:41:18.063 (queue=0)
+06:41:19.022 - [MixNode 3] Received msg from client None (queue=1) at 06:41:19.022
+06:41:19.069 - [MixNode 3] No eligible messages at 06:41:19.069 (queue=1)
+06:41:19.936 - [MixNode 3] Received msg from client None (queue=2) at 06:41:19.936
+06:41:19.967 - [MixNode 3] Injected cover msg cover-MixNode 3-2133 at 06:41:19.967
+06:41:20.076 - [MixNode 3] Shuffled batch of 1 messages at 06:41:20.076
+06:41:20.077 - [MixNode 3] Scheduled msg with jitter=0.094s at 06:41:20.077
+06:41:20.173 - [MixNode 3] Forwarded msg_id=cover-MixNode 1-2134 to ('127.0.0.1', 9000) (TCP) at 06:41:20.173
+06:41:21.086 - [MixNode 3] Shuffled batch of 2 messages at 06:41:21.086
+06:41:21.087 - [MixNode 3] Scheduled msg with jitter=0.079s at 06:41:21.087
+06:41:21.088 - [MixNode 3] Scheduled msg with jitter=0.055s at 06:41:21.088
+06:41:21.143 - [MixNode 3] Forwarded msg_id=cover-MixNode 3-2133 to ('127.0.0.1', 9000) (TCP) at 06:41:21.143
+06:41:21.171 - [MixNode 3] Forwarded msg_id=cover-MixNode 2-2134 to ('127.0.0.1', 9000) (TCP) at 06:41:21.171
+06:41:22.102 - [MixNode 3] No eligible messages at 06:41:22.102 (queue=0)
+06:41:23.108 - [MixNode 3] No eligible messages at 06:41:23.108 (queue=0)
+06:41:23.985 - [MixNode 3] Received msg from client None (queue=1) at 06:41:23.985
+06:41:24.112 - [MixNode 3] No eligible messages at 06:41:24.112 (queue=1)
+06:41:24.971 - [MixNode 3] Injected cover msg cover-MixNode 3-2134 at 06:41:24.971
+06:41:24.973 - [MixNode 3] Received msg from client None (queue=3) at 06:41:24.973
+06:41:25.129 - [MixNode 3] Shuffled batch of 1 messages at 06:41:25.129
+06:41:25.131 - [MixNode 3] Scheduled msg with jitter=0.146s at 06:41:25.131
+06:41:25.287 - [MixNode 3] Forwarded msg_id=cover-MixNode 1-2135 to ('127.0.0.1', 9000) (TCP) at 06:41:25.287
+06:41:26.136 - [MixNode 3] Shuffled batch of 2 messages at 06:41:26.136
+06:41:26.137 - [MixNode 3] Scheduled msg with jitter=0.229s at 06:41:26.137
+06:41:26.138 - [MixNode 3] Scheduled msg with jitter=0.224s at 06:41:26.138
+06:41:26.368 - [MixNode 3] Forwarded msg_id=cover-MixNode 2-2135 to ('127.0.0.1', 9000) (TCP) at 06:41:26.368
+06:41:26.368 - [MixNode 3] Forwarded msg_id=cover-MixNode 3-2134 to ('127.0.0.1', 9000) (TCP) at 06:41:26.368
+06:41:27.142 - [MixNode 3] No eligible messages at 06:41:27.142 (queue=0)
+06:41:28.146 - [MixNode 3] No eligible messages at 06:41:28.146 (queue=0)
+06:41:29.023 - [MixNode 3] Received msg from client None (queue=1) at 06:41:29.023
+06:41:29.162 - [MixNode 3] No eligible messages at 06:41:29.162 (queue=1)
+06:41:29.969 - [MixNode 3] Received msg from client None (queue=2) at 06:41:29.969
+06:41:29.983 - [MixNode 3] Injected cover msg cover-MixNode 3-2135 at 06:41:29.983
+06:41:30.172 - [MixNode 3] Shuffled batch of 1 messages at 06:41:30.172
+06:41:30.173 - [MixNode 3] Scheduled msg with jitter=0.095s at 06:41:30.173
+06:41:30.285 - [MixNode 3] Forwarded msg_id=cover-MixNode 1-2136 to ('127.0.0.1', 9000) (TCP) at 06:41:30.285
+06:41:31.177 - [MixNode 3] Shuffled batch of 2 messages at 06:41:31.177
+06:41:31.178 - [MixNode 3] Scheduled msg with jitter=0.120s at 06:41:31.178
+06:41:31.178 - [MixNode 3] Scheduled msg with jitter=0.195s at 06:41:31.178
+06:41:31.307 - [MixNode 3] Forwarded msg_id=cover-MixNode 3-2135 to ('127.0.0.1', 9000) (TCP) at 06:41:31.307
+06:41:31.384 - [MixNode 3] Forwarded msg_id=cover-MixNode 2-2136 to ('127.0.0.1', 9000) (TCP) at 06:41:31.384
+06:41:32.180 - [MixNode 3] No eligible messages at 06:41:32.180 (queue=0)
+06:41:33.186 - [MixNode 3] No eligible messages at 06:41:33.186 (queue=0)
+06:41:34.190 - [MixNode 3] No eligible messages at 06:41:34.190 (queue=0)
+06:41:34.190 - [MixNode 3] Received msg from client None (queue=1) at 06:41:34.190
+06:41:34.984 - [MixNode 3] Injected cover msg cover-MixNode 3-2136 at 06:41:34.984
+06:41:35.127 - [MixNode 3] Received msg from client None (queue=3) at 06:41:35.127
+06:41:35.208 - [MixNode 3] Shuffled batch of 1 messages at 06:41:35.208
+06:41:35.210 - [MixNode 3] Scheduled msg with jitter=0.073s at 06:41:35.210
+06:41:35.286 - [MixNode 3] Forwarded msg_id=cover-MixNode 1-2137 to ('127.0.0.1', 9000) (TCP) at 06:41:35.286
+06:41:36.217 - [MixNode 3] Shuffled batch of 2 messages at 06:41:36.217
+06:41:36.218 - [MixNode 3] Scheduled msg with jitter=0.088s at 06:41:36.218
+06:41:36.219 - [MixNode 3] Scheduled msg with jitter=0.120s at 06:41:36.219
+06:41:36.319 - [MixNode 3] Forwarded msg_id=cover-MixNode 3-2136 to ('127.0.0.1', 9000) (TCP) at 06:41:36.319
+06:41:36.348 - [MixNode 3] Forwarded msg_id=cover-MixNode 2-2137 to ('127.0.0.1', 9000) (TCP) at 06:41:36.348
+06:41:37.231 - [MixNode 3] No eligible messages at 06:41:37.231 (queue=0)
+06:41:38.234 - [MixNode 3] No eligible messages at 06:41:38.234 (queue=0)
+06:41:39.185 - [MixNode 3] Received msg from client None (queue=1) at 06:41:39.185
+06:41:39.244 - [MixNode 3] No eligible messages at 06:41:39.244 (queue=1)
+06:41:39.994 - [MixNode 3] Injected cover msg cover-MixNode 3-2137 at 06:41:39.994
+06:41:40.199 - [MixNode 3] Received msg from client None (queue=3) at 06:41:40.199
+06:41:40.261 - [MixNode 3] Shuffled batch of 1 messages at 06:41:40.261
+06:41:40.262 - [MixNode 3] Scheduled msg with jitter=0.209s at 06:41:40.262
+06:41:40.485 - [MixNode 3] Forwarded msg_id=cover-MixNode 1-2138 to ('127.0.0.1', 9000) (TCP) at 06:41:40.485
+06:41:41.268 - [MixNode 3] Shuffled batch of 2 messages at 06:41:41.268
+06:41:41.269 - [MixNode 3] Scheduled msg with jitter=0.209s at 06:41:41.269
+06:41:41.270 - [MixNode 3] Scheduled msg with jitter=0.234s at 06:41:41.270
+06:41:41.490 - [MixNode 3] Forwarded msg_id=cover-MixNode 3-2137 to ('127.0.0.1', 9000) (TCP) at 06:41:41.490
+06:41:41.505 - [MixNode 3] Forwarded msg_id=cover-MixNode 2-2138 to ('127.0.0.1', 9000) (TCP) at 06:41:41.505
+06:41:42.283 - [MixNode 3] No eligible messages at 06:41:42.283 (queue=0)
+06:41:43.289 - [MixNode 3] No eligible messages at 06:41:43.289 (queue=0)
+06:41:44.293 - [MixNode 3] No eligible messages at 06:41:44.293 (queue=0)
+06:41:44.314 - [MixNode 3] Received msg from client None (queue=1) at 06:41:44.314
+06:41:45.002 - [MixNode 3] Injected cover msg cover-MixNode 3-2138 at 06:41:45.002
+06:41:45.229 - [MixNode 3] Received msg from client None (queue=3) at 06:41:45.229
+06:41:45.303 - [MixNode 3] Shuffled batch of 1 messages at 06:41:45.303
+06:41:45.304 - [MixNode 3] Scheduled msg with jitter=0.074s at 06:41:45.303
+06:41:45.389 - [MixNode 3] Forwarded msg_id=cover-MixNode 1-2139 to ('127.0.0.1', 9000) (TCP) at 06:41:45.388
+06:41:46.318 - [MixNode 3] Shuffled batch of 2 messages at 06:41:46.318
+06:41:46.320 - [MixNode 3] Scheduled msg with jitter=0.160s at 06:41:46.320
+06:41:46.320 - [MixNode 3] Scheduled msg with jitter=0.143s at 06:41:46.320
+06:41:46.468 - [MixNode 3] Forwarded msg_id=cover-MixNode 2-2139 to ('127.0.0.1', 9000) (TCP) at 06:41:46.468
+06:41:46.484 - [MixNode 3] Forwarded msg_id=cover-MixNode 3-2138 to ('127.0.0.1', 9000) (TCP) at 06:41:46.484
+06:41:47.327 - [MixNode 3] No eligible messages at 06:41:47.327 (queue=0)
+06:41:48.362 - [MixNode 3] No eligible messages at 06:41:48.362 (queue=0)
+06:41:49.363 - [MixNode 3] Received msg from client None (queue=1) at 06:41:49.363
+06:41:49.372 - [MixNode 3] No eligible messages at 06:41:49.372 (queue=1)
+06:41:49.513 - [MixNode 3] Received msg from client None (queue=2) at 06:41:49.513
+06:41:50.009 - [MixNode 3] Injected cover msg cover-MixNode 3-2139 at 06:41:50.009
+06:41:50.380 - [MixNode 3] Shuffled batch of 2 messages at 06:41:50.380
+06:41:50.382 - [MixNode 3] Scheduled msg with jitter=0.086s at 06:41:50.382
+06:41:50.383 - [MixNode 3] Scheduled msg with jitter=0.138s at 06:41:50.383
+06:41:50.469 - [MixNode 3] Forwarded msg_id=cover-MixNode 1-2140 to ('127.0.0.1', 9000) (TCP) at 06:41:50.469
+06:41:50.534 - [MixNode 3] Forwarded msg_id=cover-MixNode 2-2140 to ('127.0.0.1', 9000) (TCP) at 06:41:50.533
+06:41:51.397 - [MixNode 3] Shuffled batch of 1 messages at 06:41:51.397
+06:41:51.399 - [MixNode 3] Scheduled msg with jitter=0.102s at 06:41:51.399
+06:41:51.508 - [MixNode 3] Forwarded msg_id=cover-MixNode 3-2139 to ('127.0.0.1', 9000) (TCP) at 06:41:51.508
+06:41:52.411 - [MixNode 3] No eligible messages at 06:41:52.411 (queue=0)
+06:41:53.420 - [MixNode 3] No eligible messages at 06:41:53.420 (queue=0)
+06:41:54.428 - [MixNode 3] No eligible messages at 06:41:54.428 (queue=0)
+06:41:54.491 - [MixNode 3] Received msg from client None (queue=1) at 06:41:54.491
+06:41:54.587 - [MixNode 3] Received msg from client None (queue=2) at 06:41:54.587

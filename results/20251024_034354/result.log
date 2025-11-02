@@ -1,0 +1,111 @@
+===== RESULTS TIMESTAMP: 20251024_034354 =====
+
+===== ANALYZE METRICS =====
+
+MIXNET METRICS SUMMARY
+----------------------
+Total messages sent (non-dummy): 10
+Total dummy messages: 9
+
+End-to-End Latency (Client -> Aggregator)
+-----------------------------------------
+E2E latency: mean=3.511s, min=3.077s, max=3.982s
+
+Per-Hop Latency (MixNodes)
+--------------------------
+MixNode 1: mean=0.001s, min=0.001s, max=0.002s
+MixNode 2: mean=1.213s, min=0.781s, max=1.834s
+MixNode 3: mean=1.027s, min=0.872s, max=1.121s
+Aggregator: mean=1.269s, min=1.168s, max=1.325s
+
+Queue Statistics per Node
+-------------------------
+MixNode 1: avg=5.8, max=10
+MixNode 2: avg=5.5, max=10
+MixNode 3: avg=6.8, max=11
+
+Latency Distribution Summary
+----------------------------
+Median E2E latency: 3.450s
+Std dev E2E latency: 0.302s
+
+Metrics analysis complete
+
+
+===== ANALYZE AGGREGATION =====
+
+Secure Aggregation Benchmark Report
+-----------------------------------
+Number of clients expected: 10
+Number of client values loaded: 10
+
+Aggregation Validation
+----------------------
+Expected aggregation (from original values): [1, 1, 1, 1, 6]
+Aggregator reported aggregation         : [1, 1, 1, 1, 6]
+Aggregation result matches expected value
+
+Original Client Values Stats
+----------------------------
+Vector length per client: 5
+  Element 0: min=0, max=1, sum=1, mean=0.10
+  Element 1: min=0, max=1, sum=1, mean=0.10
+  Element 2: min=0, max=1, sum=1, mean=0.10
+  Element 3: min=0, max=1, sum=1, mean=0.10
+  Element 4: min=0, max=1, sum=6, mean=0.60
+
+Masked Values Stats
+-------------------
+Vector length per client: 5
+  Element 0: min=38624644533212896, max=1842948362460521796, sum=9223372036854775805, mean=922337203685477632.00
+  Element 1: min=101342193919165588, max=2298899965765256495, sum=13835058055282163707, mean=1383505805528216320.00
+  Element 2: min=565014628160449305, max=2271519453085243493, sum=11529215046068469756, mean=1152921504606846976.00
+  Element 3: min=105362986062203819, max=2242280250436080622, sum=11529215046068469756, mean=1152921504606846976.00
+  Element 4: min=170213653270351647, max=2275719142070605813, sum=11529215046068469761, mean=1152921504606846976.00
+
+Consistency Check
+-----------------
+Overall consistency: True
+
+Benchmark analysis complete
+
+
+===== VISUALIZE MIXNET =====
+D:\Assignment\IITM\Sem1\Course\AC\Project\Phase_II\UseCase\visualize.py:76: MatplotlibDeprecationWarning: The get_cmap function was deprecated in Matplotlib 3.7 and will be removed two minor releases later. Use ``matplotlib.colormaps[name]`` or ``matplotlib.colormaps.get_cmap(obj)`` instead.
+  colors = cm.get_cmap("tab20", max(len(client_nodes), 10))  # dynamically scale colors
+[Visualizer] Plot saved at results\20251024_034354\Message_flow.png
+
+
+===== PRIVACY BENCHMARK =====
+
+=== PRIVACY & CRYPTO BENCHMARK REPORT ===
+
+-> Correctness / Aggregation check
+  Expected aggregate: [1, 1, 1, 1, 6]
+  Aggregator reported: [1, 1, 1, 1, 6]
+  Match: True
+
+-> Anonymity / unlinkability proxies
+  Observations (queue_len samples): 33
+  Avg anonymity set size: 6.06 (median 6)
+  Avg entropy (bits): 2.27
+  Per-node queue summary:
+    MixNode 3: count=12, avg=6.83, max=11, median=7.0
+    MixNode 1: count=10, avg=5.80, max=10, median=7.0
+    MixNode 2: count=11, avg=5.45, max=10, median=5
+
+-> Timing leakage (rank correlation)
+  N pairs: 10, Spearman rank corr: 0.867
+  (closer to 1 = strong timing linkability; closer to 0 = low direct timing link)
+
+-> Mask randomness heuristic (low bits chi-square)
+  Examined 50 masked values, 256 bins, chi-square=246.96
+  (large chi-square indicates deviation from uniformity in low 16 bits)
+
+-> Tor info (detected via logs)
+  No Tor configuration detected in logs (or not logged)
+
+=== END REPORT ===
+
+[INFO] JSON summary written to results\20251024_034354\privacy_summary_20251023_221356.json
+

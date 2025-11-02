@@ -1,0 +1,97 @@
+{
+  "timestamp": "2025-10-23T19:52:54.628579",
+  "correctness": {
+    "expected": [
+      18,
+      14,
+      15,
+      17,
+      11
+    ],
+    "aggregator_reported": [
+      18,
+      14,
+      15,
+      17,
+      11
+    ],
+    "match": true
+  },
+  "anonymity": {
+    "observations": 237,
+    "avg_set_size": 10.426160337552743,
+    "median_set_size": 10,
+    "max_set_size": 24,
+    "avg_entropy_bits": 3.180225178036004,
+    "median_entropy_bits": 3.321928094887362
+  },
+  "per_node_queue_summary": {
+    "MixNode 3": {
+      "count": 83,
+      "avg": 11.156626506024097,
+      "max": 24,
+      "median": 11
+    },
+    "MixNode 2": {
+      "count": 79,
+      "avg": 9.746835443037975,
+      "max": 18,
+      "median": 10
+    },
+    "MixNode 1": {
+      "count": 75,
+      "avg": 10.333333333333334,
+      "max": 16,
+      "median": 10
+    }
+  },
+  "timing_correlation": {
+    "n_pairs": 75,
+    "spearman_rank_corr": 0.9614793741109531
+  },
+  "mask_lowbits_test": {
+    "n_masked": 375,
+    "bins": 256,
+    "chi_square_low16bits": 251.0053333333338,
+    "chi_sq_per_bin": 0.9804895833333351
+  },
+  "dropout_simulation": {
+    "n_clients": 75,
+    "trial_results": [
+      {
+        "k": 1,
+        "trials": 20,
+        "matches": 0,
+        "match_rate": 0.0
+      },
+      {
+        "k": 2,
+        "trials": 20,
+        "matches": 0,
+        "match_rate": 0.0
+      },
+      {
+        "k": 7,
+        "trials": 20,
+        "matches": 0,
+        "match_rate": 0.0
+      },
+      {
+        "k": 37,
+        "trials": 20,
+        "matches": 0,
+        "match_rate": 0.0
+      }
+    ]
+  },
+  "tor_info": {
+    "detected": true,
+    "tor_enabled": true,
+    "hidden_services": [
+      "MixNode 1",
+      "MixNode 2",
+      "MixNode 3",
+      "Aggregator"
+    ]
+  }
+}

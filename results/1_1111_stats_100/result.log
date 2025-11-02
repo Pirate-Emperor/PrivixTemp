@@ -1,0 +1,103 @@
+===== RESULTS TIMESTAMP: 20251024_003401 =====
+
+===== ANALYZE METRICS =====
+
+MIXNET METRICS SUMMARY
+----------------------
+Total messages sent (non-dummy): 100
+Delivered messages to Aggregator: 100
+Delivery rate: 100.0%
+Total dummy messages: 40
+
+End-to-End Latency (Client -> Aggregator)
+-----------------------------------------
+E2E latency: mean=15.050s, min=13.044s, max=17.175s
+
+Per-Hop Latency (MixNodes)
+--------------------------
+MixNode 1: mean=3.037s, min=1.630s, max=4.939s
+MixNode 2: mean=4.591s, min=3.161s, max=6.554s
+MixNode 3: mean=3.593s, min=2.619s, max=4.476s
+Aggregator: mean=3.864s, min=2.864s, max=7.317s
+
+Queue Statistics per Node
+-------------------------
+MixNode 3: avg=14.5, max=40
+MixNode 1: avg=10.6, max=22
+MixNode 2: avg=12.1, max=24
+
+Latency Distribution Summary
+----------------------------
+Median E2E latency: 15.040s
+Std dev E2E latency: 0.893s
+
+Metrics analysis complete
+
+
+===== ANALYZE AGGREGATION =====
+
+Secure Aggregation Benchmark Report
+-----------------------------------
+Number of clients expected: 100
+Number of client values loaded: 100
+
+Aggregation Validation
+----------------------
+Expected aggregation (from original values): 5219
+Aggregator reported aggregation         : 5219
+Aggregation result matches expected value
+
+Original Client Values Stats
+----------------------------
+Min: 1, Max: 100, Sum: 5219, Mean: 52.19
+
+Masked Values Stats
+-------------------
+Min: 28356540453969616, Max: 2270682415331011634, Sum: 126821365506753172524, Mean: 1268213655067531776.00
+
+Consistency Check
+-----------------
+Overall consistency: True
+
+Benchmark analysis complete
+
+
+===== VISUALIZE MIXNET =====
+D:\Assignment\IITM\Sem1\Course\AC\Project\Phase_II\UseCase\visualize.py:82: MatplotlibDeprecationWarning: The get_cmap function was deprecated in Matplotlib 3.7 and will be removed two minor releases later. Use ``matplotlib.colormaps[name]`` or ``matplotlib.colormaps.get_cmap(obj)`` instead.
+  colors = cm.get_cmap("tab20", max(len(client_nodes), 10))  # dynamically scale colors
+[Visualizer] Plot saved at results\20251024_003401\Message_flow.png
+
+
+===== PRIVACY BENCHMARK =====
+
+=== PRIVACY & CRYPTO BENCHMARK REPORT ===
+
+-> Correctness / Aggregation check
+  Expected aggregate: 5219
+  Aggregator reported: 5219
+  Match: True
+
+-> Anonymity / unlinkability proxies
+  Observations (queue_len samples): 313
+  Avg anonymity set size: 12.46 (median 11)
+  Avg entropy (bits): 3.33
+  Per-node queue summary:
+    MixNode 3: count=109, avg=14.52, max=40, median=11
+    MixNode 2: count=104, avg=12.12, max=24, median=11.0
+    MixNode 1: count=100, avg=10.58, max=22, median=10.0
+
+-> Timing leakage (rank correlation)
+  N pairs: 100, Spearman rank corr: 0.970
+  (closer to 1 = strong timing linkability; closer to 0 = low direct timing link)
+
+-> Mask randomness heuristic (low bits chi-square)
+  Examined 100 masked values, 256 bins, chi-square=248.16
+  (large chi-square indicates deviation from uniformity in low 16 bits)
+
+-> Tor info (detected via logs)
+  Tor enabled: {'detected': True, 'tor_enabled': True, 'hidden_services': ['MixNode 1', 'MixNode 2', 'MixNode 3', 'Aggregator']}
+
+=== END REPORT ===
+
+[INFO] JSON summary written to results\20251024_003401\privacy_summary_20251023_190405.json
+

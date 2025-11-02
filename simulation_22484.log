@@ -1,0 +1,56 @@
+06:40:41.240 - [Aggregator] Received init. Expecting 10 clients. Tor enabled=False, hidden_services=['MixNode 1', 'MixNode 2', 'MixNode 3', 'Aggregator']
+06:40:44.769 - [Aggregator] Received msg_id=5-7f6b3e from Client 5. Latency=2.465s. Total received: 1
+06:40:44.769 - [Aggregator] Ignored dummy message cover-MixNode 1-2127 from ('127.0.0.1', 53519)
+06:40:44.784 - [Aggregator] Received msg_id=1-e700b8 from Client 1. Latency=2.920s. Total received: 2
+06:40:44.800 - [Aggregator] Received msg_id=3-26e5dc from Client 3. Latency=2.715s. Total received: 3
+06:40:44.801 - [Aggregator] Received msg_id=0-eeb038 from Client 0. Latency=3.045s. Total received: 4
+06:40:44.847 - [Aggregator] Received msg_id=2-442537 from Client 2. Latency=2.872s. Total received: 5
+06:40:44.894 - [Aggregator] Received msg_id=4-f32657 from Client 4. Latency=2.699s. Total received: 6
+06:40:44.879 - [Aggregator] Ignored dummy message cover-MixNode 3-2126 from ('127.0.0.1', 53525)
+06:40:46.784 - [Aggregator] Received msg_id=6-ce41b0 from Client 6. Latency=4.371s. Total received: 7
+06:40:46.857 - [Aggregator] Received msg_id=8-0f5497 from Client 8. Latency=4.231s. Total received: 8
+06:40:46.877 - [Aggregator] Received msg_id=7-b964ba from Client 7. Latency=4.361s. Total received: 9
+06:40:46.920 - [Aggregator] Received msg_id=9-7aa57e from Client 9. Latency=4.182s. Total received: 10
+06:40:46.920 - [Aggregator] Ignored dummy message cover-MixNode 2-2127 from ('127.0.0.1', 53536)
+06:40:47.835 - [Aggregator] All clients received (10). Aggregated poll vectors at 06:40:47.835
+06:40:47.836 - [Aggregator] Individual masked poll vectors: [[2285444343071686924, 1520164265816022715, 489444732155224220, 1065116411709783351, 1340464827496648938], [2085242434503726176, 624223221493458408, 1922360041694523097, 1637789258702144620, 1527499598141230715], [1340006157798304181, 938109675734026672, 743103170126043777, 1323676036797073583, 1100669367931587041], [1076937335032508005, 328429998318589137, 106680136684380403, 914717592165544356, 857798322775476123], [1786610858325678225, 199449188393855480, 1051481471515070212, 1833281831650583868, 2000084609641321886], [879976955373359228, 1766242446636328543, 2023325339844103044, 1609531759467442651, 1125965539586540375], [1129261663662326093, 338644704643305735, 1027940371017339500, 2053340832627268554, 1922195509643270099], [2060031354826834487, 267422583206091322, 425963846724669365, 603096338745198409, 153169896923166083], [1215570974854232034, 639900267109733309, 200633101532263411, 2096482112092348915, 2124271554025687979], [2281818987047202305, 294942676289670537, 1232439825561158776, 698025881324775400, 1682938829117234469]]
+06:40:47.837 - [Aggregator] Aggregated poll totals: [1, 5, 1, 1, 2]
+06:40:49.922 - [Aggregator] Ignored dummy message cover-MixNode 3-2127 from ('127.0.0.1', 53540)
+06:40:50.805 - [Aggregator] Ignored dummy message cover-MixNode 2-2128 from ('127.0.0.1', 53541)
+06:40:50.862 - [Aggregator] Ignored dummy message cover-MixNode 1-2128 from ('127.0.0.1', 53542)
+06:40:54.833 - [Aggregator] Ignored dummy message cover-MixNode 3-2128 from ('127.0.0.1', 53546)
+06:40:55.913 - [Aggregator] Ignored dummy message cover-MixNode 1-2129 from ('127.0.0.1', 53547)
+06:40:56.005 - [Aggregator] Ignored dummy message cover-MixNode 2-2129 from ('127.0.0.1', 53548)
+06:40:59.939 - [Aggregator] Ignored dummy message cover-MixNode 3-2129 from ('127.0.0.1', 53556)
+06:41:00.934 - [Aggregator] Ignored dummy message cover-MixNode 1-2130 from ('127.0.0.1', 53557)
+06:41:00.984 - [Aggregator] Ignored dummy message cover-MixNode 2-2130 from ('127.0.0.1', 53558)
+06:41:06.043 - [Aggregator] Ignored dummy message cover-MixNode 3-2130 from ('127.0.0.1', 53562)
+06:41:06.102 - [Aggregator] Ignored dummy message cover-MixNode 2-2131 from ('127.0.0.1', 53563)
+06:41:06.103 - [Aggregator] Ignored dummy message cover-MixNode 1-2131 from ('127.0.0.1', 53564)
+06:41:10.080 - [Aggregator] Ignored dummy message cover-MixNode 1-2132 from ('127.0.0.1', 53569)
+06:41:11.147 - [Aggregator] Ignored dummy message cover-MixNode 2-2132 from ('127.0.0.1', 53571)
+06:41:11.244 - [Aggregator] Ignored dummy message cover-MixNode 3-2131 from ('127.0.0.1', 53572)
+06:41:15.279 - [Aggregator] Ignored dummy message cover-MixNode 1-2133 from ('127.0.0.1', 53577)
+06:41:16.108 - [Aggregator] Ignored dummy message cover-MixNode 3-2132 from ('127.0.0.1', 53578)
+06:41:16.108 - [Aggregator] Ignored dummy message cover-MixNode 2-2133 from ('127.0.0.1', 53579)
+06:41:20.177 - [Aggregator] Ignored dummy message cover-MixNode 1-2134 from ('127.0.0.1', 53584)
+06:41:21.143 - [Aggregator] Ignored dummy message cover-MixNode 3-2133 from ('127.0.0.1', 53585)
+06:41:21.172 - [Aggregator] Ignored dummy message cover-MixNode 2-2134 from ('127.0.0.1', 53586)
+06:41:25.288 - [Aggregator] Ignored dummy message cover-MixNode 1-2135 from ('127.0.0.1', 53592)
+06:41:26.368 - [Aggregator] Ignored dummy message cover-MixNode 3-2134 from ('127.0.0.1', 53594)
+06:41:26.368 - [Aggregator] Ignored dummy message cover-MixNode 2-2135 from ('127.0.0.1', 53593)
+06:41:30.285 - [Aggregator] Ignored dummy message cover-MixNode 1-2136 from ('127.0.0.1', 53598)
+06:41:31.308 - [Aggregator] Ignored dummy message cover-MixNode 3-2135 from ('127.0.0.1', 53599)
+06:41:31.385 - [Aggregator] Ignored dummy message cover-MixNode 2-2136 from ('127.0.0.1', 53600)
+06:41:35.287 - [Aggregator] Ignored dummy message cover-MixNode 1-2137 from ('127.0.0.1', 53605)
+06:41:36.319 - [Aggregator] Ignored dummy message cover-MixNode 3-2136 from ('127.0.0.1', 53606)
+06:41:36.349 - [Aggregator] Ignored dummy message cover-MixNode 2-2137 from ('127.0.0.1', 53607)
+06:41:40.486 - [Aggregator] Ignored dummy message cover-MixNode 1-2138 from ('127.0.0.1', 53611)
+06:41:41.491 - [Aggregator] Ignored dummy message cover-MixNode 3-2137 from ('127.0.0.1', 53612)
+06:41:41.506 - [Aggregator] Ignored dummy message cover-MixNode 2-2138 from ('127.0.0.1', 53613)
+06:41:45.389 - [Aggregator] Ignored dummy message cover-MixNode 1-2139 from ('127.0.0.1', 53617)
+06:41:46.469 - [Aggregator] Ignored dummy message cover-MixNode 2-2139 from ('127.0.0.1', 53618)
+06:41:46.485 - [Aggregator] Ignored dummy message cover-MixNode 3-2138 from ('127.0.0.1', 53619)
+06:41:50.470 - [Aggregator] Ignored dummy message cover-MixNode 1-2140 from ('127.0.0.1', 53623)
+06:41:50.534 - [Aggregator] Ignored dummy message cover-MixNode 2-2140 from ('127.0.0.1', 53624)
+06:41:51.509 - [Aggregator] Ignored dummy message cover-MixNode 3-2139 from ('127.0.0.1', 53625)

@@ -1,0 +1,113 @@
+===== RESULTS TIMESTAMP: 20251024_004814 =====
+
+===== ANALYZE METRICS =====
+
+MIXNET METRICS SUMMARY
+----------------------
+Total messages sent (non-dummy): 50
+Delivered messages to Aggregator: 50
+Delivery rate: 100.0%
+Total dummy messages: 31
+
+End-to-End Latency (Client -> Aggregator)
+-----------------------------------------
+E2E latency: mean=10.501s, min=9.633s, max=11.843s
+
+Per-Hop Latency (MixNodes)
+--------------------------
+MixNode 1: mean=1.432s, min=1.223s, max=1.726s
+MixNode 2: mean=2.971s, min=2.099s, max=3.584s
+MixNode 3: mean=3.218s, min=2.694s, max=3.796s
+Aggregator: mean=2.880s, min=2.368s, max=3.450s
+
+Queue Statistics per Node
+-------------------------
+MixNode 3: avg=7.7, max=17
+MixNode 2: avg=7.1, max=13
+MixNode 1: avg=9.0, max=17
+
+Latency Distribution Summary
+----------------------------
+Median E2E latency: 10.361s
+Std dev E2E latency: 0.556s
+
+Metrics analysis complete
+
+
+===== ANALYZE AGGREGATION =====
+
+Secure Aggregation Benchmark Report
+-----------------------------------
+Number of clients expected: 50
+Number of client values loaded: 50
+
+Aggregation Validation
+----------------------
+Expected aggregation (from original values): [6, 9, 11, 14, 10]
+Aggregator reported aggregation         : [6, 9, 11, 14, 10]
+Aggregation result matches expected value
+
+Original Client Values Stats
+----------------------------
+Vector length per client: 5
+  Element 0: min=0, max=1, sum=6, mean=0.12
+  Element 1: min=0, max=1, sum=9, mean=0.18
+  Element 2: min=0, max=1, sum=11, mean=0.22
+  Element 3: min=0, max=1, sum=14, mean=0.28
+  Element 4: min=0, max=1, sum=10, mean=0.20
+
+Masked Values Stats
+-------------------
+Vector length per client: 5
+  Element 0: min=33150374563455879, max=2233691920700150274, sum=59951918239556042732, mean=1199038364791120896.00
+  Element 1: min=7450502898101897, max=2257150821833074400, sum=53034389211914960882, mean=1060687784238299264.00
+  Element 2: min=22350218906198012, max=2257751913943416441, sum=50728546202701266933, mean=1014570924054025344.00
+  Element 3: min=33775983022919789, max=2222710807834455630, sum=55340232221128654838, mean=1106804644422573056.00
+  Element 4: min=53649622487308496, max=2297322213186371650, sum=59951918239556042736, mean=1199038364791120896.00
+
+Consistency Check
+-----------------
+Overall consistency: True
+
+Benchmark analysis complete
+
+
+===== VISUALIZE MIXNET =====
+D:\Assignment\IITM\Sem1\Course\AC\Project\Phase_II\UseCase\visualize.py:82: MatplotlibDeprecationWarning: The get_cmap function was deprecated in Matplotlib 3.7 and will be removed two minor releases later. Use ``matplotlib.colormaps[name]`` or ``matplotlib.colormaps.get_cmap(obj)`` instead.
+  colors = cm.get_cmap("tab20", max(len(client_nodes), 10))  # dynamically scale colors
+[Visualizer] Plot saved at results\20251024_004814\Message_flow.png
+
+
+===== PRIVACY BENCHMARK =====
+
+=== PRIVACY & CRYPTO BENCHMARK REPORT ===
+
+-> Correctness / Aggregation check
+  Expected aggregate: [6, 9, 11, 14, 10]
+  Aggregator reported: [6, 9, 11, 14, 10]
+  Match: True
+
+-> Anonymity / unlinkability proxies
+  Observations (queue_len samples): 160
+  Avg anonymity set size: 7.88 (median 8.0)
+  Avg entropy (bits): 2.78
+  Per-node queue summary:
+    MixNode 3: count=57, avg=7.68, max=17, median=8
+    MixNode 2: count=53, avg=7.06, max=13, median=7
+    MixNode 1: count=50, avg=8.98, max=17, median=9.0
+
+-> Timing leakage (rank correlation)
+  N pairs: 50, Spearman rank corr: 0.949
+  (closer to 1 = strong timing linkability; closer to 0 = low direct timing link)
+
+-> Mask randomness heuristic (low bits chi-square)
+  Examined 250 masked values, 256 bins, chi-square=286.58
+  (large chi-square indicates deviation from uniformity in low 16 bits)
+
+-> Tor info (detected via logs)
+  Tor enabled: {'detected': True, 'tor_enabled': True, 'hidden_services': ['MixNode 1', 'MixNode 2', 'MixNode 3', 'Aggregator']}
+
+=== END REPORT ===
+
+[INFO] JSON summary written to results\20251024_004814\privacy_summary_20251023_191817.json
+

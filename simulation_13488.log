@@ -1,0 +1,148 @@
+06:40:41.241 - [MixNode 1] Received init. Tor enabled=False, hidden=True
+06:40:41.758 - [MixNode 1] Received msg from client 0 (queue=1) at 06:40:41.758
+06:40:41.816 - [MixNode 1] No eligible messages at 06:40:41.816 (queue=1)
+06:40:41.867 - [MixNode 1] Received msg from client 1 (queue=2) at 06:40:41.867
+06:40:41.976 - [MixNode 1] Received msg from client 2 (queue=3) at 06:40:41.976
+06:40:42.087 - [MixNode 1] Received msg from client 3 (queue=4) at 06:40:42.087
+06:40:42.197 - [MixNode 1] Received msg from client 4 (queue=5) at 06:40:42.197
+06:40:42.302 - [MixNode 1] Injected cover msg cover-MixNode 1-2127 at 06:40:42.302
+06:40:42.305 - [MixNode 1] Received msg from client 5 (queue=7) at 06:40:42.305
+06:40:42.415 - [MixNode 1] Received msg from client 6 (queue=8) at 06:40:42.415
+06:40:42.518 - [MixNode 1] Received msg from client 7 (queue=9) at 06:40:42.518
+06:40:42.628 - [MixNode 1] Received msg from client 8 (queue=10) at 06:40:42.628
+06:40:42.740 - [MixNode 1] Received msg from client 9 (queue=11) at 06:40:42.740
+06:40:42.826 - [MixNode 1] Shuffled batch of 7 messages at 06:40:42.826
+06:40:42.828 - [MixNode 1] Scheduled msg with jitter=0.181s at 06:40:42.828
+06:40:42.828 - [MixNode 1] Scheduled msg with jitter=0.171s at 06:40:42.828
+06:40:42.829 - [MixNode 1] Scheduled msg with jitter=0.161s at 06:40:42.829
+06:40:42.829 - [MixNode 1] Scheduled msg with jitter=0.200s at 06:40:42.829
+06:40:42.830 - [MixNode 1] Scheduled msg with jitter=0.169s at 06:40:42.830
+06:40:42.830 - [MixNode 1] Scheduled msg with jitter=0.235s at 06:40:42.830
+06:40:42.831 - [MixNode 1] Scheduled msg with jitter=0.178s at 06:40:42.831
+06:40:43.004 - [MixNode 1] Forwarded msg_id=3-26e5dc to ('127.0.0.1', 8002) (TCP) at 06:40:43.004
+06:40:43.004 - [MixNode 1] Forwarded msg_id=0-eeb038 to ('127.0.0.1', 8002) (TCP) at 06:40:43.004
+06:40:43.004 - [MixNode 1] Forwarded msg_id=2-442537 to ('127.0.0.1', 8002) (TCP) at 06:40:43.004
+06:40:43.018 - [MixNode 1] Forwarded msg_id=cover-MixNode 1-2127 to ('127.0.0.1', 8002) (TCP) at 06:40:43.018
+06:40:43.018 - [MixNode 1] Forwarded msg_id=4-f32657 to ('127.0.0.1', 8002) (TCP) at 06:40:43.018
+06:40:43.031 - [MixNode 1] Forwarded msg_id=5-7f6b3e to ('127.0.0.1', 8002) (TCP) at 06:40:43.031
+06:40:43.068 - [MixNode 1] Forwarded msg_id=1-e700b8 to ('127.0.0.1', 8002) (TCP) at 06:40:43.068
+06:40:43.843 - [MixNode 1] Shuffled batch of 4 messages at 06:40:43.843
+06:40:43.845 - [MixNode 1] Scheduled msg with jitter=0.214s at 06:40:43.845
+06:40:43.845 - [MixNode 1] Scheduled msg with jitter=0.129s at 06:40:43.845
+06:40:43.846 - [MixNode 1] Scheduled msg with jitter=0.168s at 06:40:43.846
+06:40:43.846 - [MixNode 1] Scheduled msg with jitter=0.234s at 06:40:43.846
+06:40:43.983 - [MixNode 1] Forwarded msg_id=9-7aa57e to ('127.0.0.1', 8002) (TCP) at 06:40:43.983
+06:40:44.028 - [MixNode 1] Forwarded msg_id=8-0f5497 to ('127.0.0.1', 8002) (TCP) at 06:40:44.028
+06:40:44.066 - [MixNode 1] Forwarded msg_id=7-b964ba to ('127.0.0.1', 8002) (TCP) at 06:40:44.066
+06:40:44.094 - [MixNode 1] Forwarded msg_id=6-ce41b0 to ('127.0.0.1', 8002) (TCP) at 06:40:44.094
+06:40:44.862 - [MixNode 1] No eligible messages at 06:40:44.862 (queue=0)
+06:40:45.943 - [MixNode 1] No eligible messages at 06:40:45.943 (queue=0)
+06:40:46.952 - [MixNode 1] No eligible messages at 06:40:46.952 (queue=0)
+06:40:47.341 - [MixNode 1] Injected cover msg cover-MixNode 1-2128 at 06:40:47.341
+06:40:47.968 - [MixNode 1] Shuffled batch of 1 messages at 06:40:47.968
+06:40:47.969 - [MixNode 1] Scheduled msg with jitter=0.218s at 06:40:47.969
+06:40:48.188 - [MixNode 1] Forwarded msg_id=cover-MixNode 1-2128 to ('127.0.0.1', 8002) (TCP) at 06:40:48.188
+06:40:48.973 - [MixNode 1] No eligible messages at 06:40:48.973 (queue=0)
+06:40:49.985 - [MixNode 1] No eligible messages at 06:40:49.985 (queue=0)
+06:40:50.988 - [MixNode 1] No eligible messages at 06:40:50.988 (queue=0)
+06:40:51.992 - [MixNode 1] No eligible messages at 06:40:51.992 (queue=0)
+06:40:52.349 - [MixNode 1] Injected cover msg cover-MixNode 1-2129 at 06:40:52.349
+06:40:52.999 - [MixNode 1] Shuffled batch of 1 messages at 06:40:52.999
+06:40:53.104 - [MixNode 1] Scheduled msg with jitter=0.204s at 06:40:53.104
+06:40:53.314 - [MixNode 1] Forwarded msg_id=cover-MixNode 1-2129 to ('127.0.0.1', 8002) (TCP) at 06:40:53.314
+06:40:54.112 - [MixNode 1] No eligible messages at 06:40:54.112 (queue=0)
+06:40:55.113 - [MixNode 1] No eligible messages at 06:40:55.113 (queue=0)
+06:40:56.122 - [MixNode 1] No eligible messages at 06:40:56.122 (queue=0)
+06:40:57.130 - [MixNode 1] No eligible messages at 06:40:57.130 (queue=0)
+06:40:57.365 - [MixNode 1] Injected cover msg cover-MixNode 1-2130 at 06:40:57.365
+06:40:58.146 - [MixNode 1] Shuffled batch of 1 messages at 06:40:58.146
+06:40:58.147 - [MixNode 1] Scheduled msg with jitter=0.229s at 06:40:58.147
+06:40:58.387 - [MixNode 1] Forwarded msg_id=cover-MixNode 1-2130 to ('127.0.0.1', 8002) (TCP) at 06:40:58.386
+06:40:59.153 - [MixNode 1] No eligible messages at 06:40:59.153 (queue=0)
+06:41:00.157 - [MixNode 1] No eligible messages at 06:41:00.157 (queue=0)
+06:41:01.176 - [MixNode 1] No eligible messages at 06:41:01.176 (queue=0)
+06:41:02.177 - [MixNode 1] No eligible messages at 06:41:02.177 (queue=0)
+06:41:02.375 - [MixNode 1] Injected cover msg cover-MixNode 1-2131 at 06:41:02.375
+06:41:03.182 - [MixNode 1] Shuffled batch of 1 messages at 06:41:03.182
+06:41:03.183 - [MixNode 1] Scheduled msg with jitter=0.055s at 06:41:03.183
+06:41:03.243 - [MixNode 1] Forwarded msg_id=cover-MixNode 1-2131 to ('127.0.0.1', 8002) (TCP) at 06:41:03.243
+06:41:04.188 - [MixNode 1] No eligible messages at 06:41:04.188 (queue=0)
+06:41:05.968 - [MixNode 1] No eligible messages at 06:41:05.968 (queue=0)
+06:41:06.975 - [MixNode 1] No eligible messages at 06:41:06.975 (queue=0)
+06:41:07.383 - [MixNode 1] Injected cover msg cover-MixNode 1-2132 at 06:41:07.383
+06:41:07.977 - [MixNode 1] Shuffled batch of 1 messages at 06:41:07.977
+06:41:07.978 - [MixNode 1] Scheduled msg with jitter=0.084s at 06:41:07.978
+06:41:08.073 - [MixNode 1] Forwarded msg_id=cover-MixNode 1-2132 to ('127.0.0.1', 8002) (TCP) at 06:41:08.073
+06:41:08.989 - [MixNode 1] No eligible messages at 06:41:08.989 (queue=0)
+06:41:10.000 - [MixNode 1] No eligible messages at 06:41:10.000 (queue=0)
+06:41:11.006 - [MixNode 1] No eligible messages at 06:41:11.006 (queue=0)
+06:41:12.012 - [MixNode 1] No eligible messages at 06:41:12.012 (queue=0)
+06:41:12.398 - [MixNode 1] Injected cover msg cover-MixNode 1-2133 at 06:41:12.398
+06:41:13.018 - [MixNode 1] Shuffled batch of 1 messages at 06:41:13.018
+06:41:13.021 - [MixNode 1] Scheduled msg with jitter=0.189s at 06:41:13.021
+06:41:13.213 - [MixNode 1] Forwarded msg_id=cover-MixNode 1-2133 to ('127.0.0.1', 8002) (TCP) at 06:41:13.213
+06:41:14.030 - [MixNode 1] No eligible messages at 06:41:14.030 (queue=0)
+06:41:15.042 - [MixNode 1] No eligible messages at 06:41:15.042 (queue=0)
+06:41:16.045 - [MixNode 1] No eligible messages at 06:41:16.045 (queue=0)
+06:41:17.053 - [MixNode 1] No eligible messages at 06:41:17.053 (queue=0)
+06:41:17.405 - [MixNode 1] Injected cover msg cover-MixNode 1-2134 at 06:41:17.405
+06:41:18.063 - [MixNode 1] Shuffled batch of 1 messages at 06:41:18.063
+06:41:18.064 - [MixNode 1] Scheduled msg with jitter=0.155s at 06:41:18.064
+06:41:18.220 - [MixNode 1] Forwarded msg_id=cover-MixNode 1-2134 to ('127.0.0.1', 8002) (TCP) at 06:41:18.220
+06:41:19.069 - [MixNode 1] No eligible messages at 06:41:19.069 (queue=0)
+06:41:20.076 - [MixNode 1] No eligible messages at 06:41:20.076 (queue=0)
+06:41:21.086 - [MixNode 1] No eligible messages at 06:41:21.086 (queue=0)
+06:41:22.102 - [MixNode 1] No eligible messages at 06:41:22.102 (queue=0)
+06:41:22.406 - [MixNode 1] Injected cover msg cover-MixNode 1-2135 at 06:41:22.406
+06:41:23.108 - [MixNode 1] Shuffled batch of 1 messages at 06:41:23.108
+06:41:23.109 - [MixNode 1] Scheduled msg with jitter=0.159s at 06:41:23.109
+06:41:23.286 - [MixNode 1] Forwarded msg_id=cover-MixNode 1-2135 to ('127.0.0.1', 8002) (TCP) at 06:41:23.286
+06:41:24.112 - [MixNode 1] No eligible messages at 06:41:24.112 (queue=0)
+06:41:25.129 - [MixNode 1] No eligible messages at 06:41:25.129 (queue=0)
+06:41:26.136 - [MixNode 1] No eligible messages at 06:41:26.136 (queue=0)
+06:41:27.143 - [MixNode 1] No eligible messages at 06:41:27.143 (queue=0)
+06:41:27.411 - [MixNode 1] Injected cover msg cover-MixNode 1-2136 at 06:41:27.411
+06:41:28.146 - [MixNode 1] Shuffled batch of 1 messages at 06:41:28.146
+06:41:28.147 - [MixNode 1] Scheduled msg with jitter=0.096s at 06:41:28.147
+06:41:28.256 - [MixNode 1] Forwarded msg_id=cover-MixNode 1-2136 to ('127.0.0.1', 8002) (TCP) at 06:41:28.256
+06:41:29.162 - [MixNode 1] No eligible messages at 06:41:29.162 (queue=0)
+06:41:30.172 - [MixNode 1] No eligible messages at 06:41:30.172 (queue=0)
+06:41:31.177 - [MixNode 1] No eligible messages at 06:41:31.177 (queue=0)
+06:41:32.180 - [MixNode 1] No eligible messages at 06:41:32.180 (queue=0)
+06:41:32.416 - [MixNode 1] Injected cover msg cover-MixNode 1-2137 at 06:41:32.416
+06:41:33.186 - [MixNode 1] Shuffled batch of 1 messages at 06:41:33.186
+06:41:33.187 - [MixNode 1] Scheduled msg with jitter=0.142s at 06:41:33.187
+06:41:33.343 - [MixNode 1] Forwarded msg_id=cover-MixNode 1-2137 to ('127.0.0.1', 8002) (TCP) at 06:41:33.343
+06:41:34.190 - [MixNode 1] No eligible messages at 06:41:34.190 (queue=0)
+06:41:35.210 - [MixNode 1] No eligible messages at 06:41:35.209 (queue=0)
+06:41:36.217 - [MixNode 1] No eligible messages at 06:41:36.217 (queue=0)
+06:41:37.231 - [MixNode 1] No eligible messages at 06:41:37.231 (queue=0)
+06:41:37.421 - [MixNode 1] Injected cover msg cover-MixNode 1-2138 at 06:41:37.421
+06:41:38.234 - [MixNode 1] Shuffled batch of 1 messages at 06:41:38.234
+06:41:38.235 - [MixNode 1] Scheduled msg with jitter=0.177s at 06:41:38.235
+06:41:38.421 - [MixNode 1] Forwarded msg_id=cover-MixNode 1-2138 to ('127.0.0.1', 8002) (TCP) at 06:41:38.421
+06:41:39.244 - [MixNode 1] No eligible messages at 06:41:39.244 (queue=0)
+06:41:40.261 - [MixNode 1] No eligible messages at 06:41:40.261 (queue=0)
+06:41:41.268 - [MixNode 1] No eligible messages at 06:41:41.268 (queue=0)
+06:41:42.283 - [MixNode 1] No eligible messages at 06:41:42.283 (queue=0)
+06:41:42.438 - [MixNode 1] Injected cover msg cover-MixNode 1-2139 at 06:41:42.438
+06:41:43.289 - [MixNode 1] Shuffled batch of 1 messages at 06:41:43.289
+06:41:43.290 - [MixNode 1] Scheduled msg with jitter=0.134s at 06:41:43.290
+06:41:43.427 - [MixNode 1] Forwarded msg_id=cover-MixNode 1-2139 to ('127.0.0.1', 8002) (TCP) at 06:41:43.427
+06:41:44.293 - [MixNode 1] No eligible messages at 06:41:44.293 (queue=0)
+06:41:45.303 - [MixNode 1] No eligible messages at 06:41:45.303 (queue=0)
+06:41:46.318 - [MixNode 1] No eligible messages at 06:41:46.318 (queue=0)
+06:41:47.327 - [MixNode 1] No eligible messages at 06:41:47.327 (queue=0)
+06:41:47.452 - [MixNode 1] Injected cover msg cover-MixNode 1-2140 at 06:41:47.452
+06:41:48.362 - [MixNode 1] Shuffled batch of 1 messages at 06:41:48.362
+06:41:48.363 - [MixNode 1] Scheduled msg with jitter=0.166s at 06:41:48.363
+06:41:48.543 - [MixNode 1] Forwarded msg_id=cover-MixNode 1-2140 to ('127.0.0.1', 8002) (TCP) at 06:41:48.543
+06:41:49.372 - [MixNode 1] No eligible messages at 06:41:49.372 (queue=0)
+06:41:50.380 - [MixNode 1] No eligible messages at 06:41:50.380 (queue=0)
+06:41:51.397 - [MixNode 1] No eligible messages at 06:41:51.397 (queue=0)
+06:41:52.411 - [MixNode 1] No eligible messages at 06:41:52.411 (queue=0)
+06:41:52.454 - [MixNode 1] Injected cover msg cover-MixNode 1-2141 at 06:41:52.454
+06:41:53.420 - [MixNode 1] Shuffled batch of 1 messages at 06:41:53.420
+06:41:53.420 - [MixNode 1] Scheduled msg with jitter=0.072s at 06:41:53.420
+06:41:53.504 - [MixNode 1] Forwarded msg_id=cover-MixNode 1-2141 to ('127.0.0.1', 8002) (TCP) at 06:41:53.504
+06:41:54.428 - [MixNode 1] No eligible messages at 06:41:54.428 (queue=0)
